@@ -744,5 +744,29 @@
   "legal-visit-body.png": {
     "webp": "legal-visit-body-1086.webp",
     "og": null
+  },
+  "labor-inspection-thumbnail.png": {
+    "webp": "labor-inspection-thumbnail-1600.webp",
+    "og": "og-labor-inspection-thumbnail.jpg"
+  },
+  "december-profit-thumbnail.png": {
+    "webp": "december-profit-thumbnail-1600.webp",
+    "og": "og-december-profit-thumbnail.jpg"
+  },
+  "customer-data-thumbnail.png": {
+    "webp": "customer-data-thumbnail-1600.webp",
+    "og": "og-customer-data-thumbnail.jpg"
+  },
+  "labor-inspection-body.png": {
+    "webp": "labor-inspection-body-1400.webp",
+    "og": null
+  },
+  "december-profit-body.png": {
+    "webp": "december-profit-body-1400.webp",
+    "og": null
+  },
+  "customer-data-body.png": {
+    "webp": "customer-data-body-1400.webp",
+    "og": null
   }
 }
