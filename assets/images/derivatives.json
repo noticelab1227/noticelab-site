@@ -720,5 +720,29 @@
   "four-hour-break-body.png": {
     "webp": "four-hour-break-body-1400.webp",
     "og": null
+  },
+  "place-badge-thumbnail.png": {
+    "webp": "place-badge-thumbnail-1086.webp",
+    "og": "og-place-badge-thumbnail.jpg"
+  },
+  "npay-voucher-thumbnail.png": {
+    "webp": "npay-voucher-thumbnail-1086.webp",
+    "og": "og-npay-voucher-thumbnail.jpg"
+  },
+  "legal-visit-thumbnail.png": {
+    "webp": "legal-visit-thumbnail-1086.webp",
+    "og": "og-legal-visit-thumbnail.jpg"
+  },
+  "place-badge-body.png": {
+    "webp": "place-badge-body-1086.webp",
+    "og": null
+  },
+  "npay-voucher-body.png": {
+    "webp": "npay-voucher-body-1086.webp",
+    "og": null
+  },
+  "legal-visit-body.png": {
+    "webp": "legal-visit-body-1086.webp",
+    "og": null
   }
 }
