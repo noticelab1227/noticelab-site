@@ -768,5 +768,29 @@
   "customer-data-body.png": {
     "webp": "customer-data-body-1400.webp",
     "og": null
+  },
+  "golmok-district-thumbnail.png": {
+    "webp": "golmok-district-thumbnail-1086.webp",
+    "og": "og-golmok-district-thumbnail.jpg"
+  },
+  "free-ai-marketing-thumbnail.png": {
+    "webp": "free-ai-marketing-thumbnail-1086.webp",
+    "og": "og-free-ai-marketing-thumbnail.jpg"
+  },
+  "green-claim-thumbnail.png": {
+    "webp": "green-claim-thumbnail-1086.webp",
+    "og": "og-green-claim-thumbnail.jpg"
+  },
+  "golmok-district-body.png": {
+    "webp": "golmok-district-body-1086.webp",
+    "og": null
+  },
+  "free-ai-marketing-body.png": {
+    "webp": "free-ai-marketing-body-1086.webp",
+    "og": null
+  },
+  "green-claim-body.png": {
+    "webp": "green-claim-body-1086.webp",
+    "og": null
   }
 }
