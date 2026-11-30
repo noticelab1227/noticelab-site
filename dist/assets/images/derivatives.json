@@ -792,5 +792,29 @@
   "green-claim-body.png": {
     "webp": "green-claim-body-1086.webp",
     "og": null
+  },
+  "gyeonggi-three-cities-december-thumbnail.png": {
+    "webp": "gyeonggi-three-cities-december-thumbnail-1600.webp",
+    "og": "og-gyeonggi-three-cities-december-thumbnail.jpg"
+  },
+  "december-bsi-gap-thumbnail.png": {
+    "webp": "december-bsi-gap-thumbnail-1600.webp",
+    "og": "og-december-bsi-gap-thumbnail.jpg"
+  },
+  "tops-ten-sentence-thumbnail.png": {
+    "webp": "tops-ten-sentence-thumbnail-1600.webp",
+    "og": "og-tops-ten-sentence-thumbnail.jpg"
+  },
+  "gyeonggi-three-cities-december-body.png": {
+    "webp": "gyeonggi-three-cities-december-body-1400.webp",
+    "og": null
+  },
+  "december-bsi-gap-body.png": {
+    "webp": "december-bsi-gap-body-1400.webp",
+    "og": null
+  },
+  "tops-ten-sentence-body.png": {
+    "webp": "tops-ten-sentence-body-1400.webp",
+    "og": null
   }
 }
