@@ -852,5 +852,29 @@
   "sponsored-disclosure-body.png": {
     "webp": "sponsored-disclosure-body-1400.webp",
     "og": null
+  },
+  "december-deadline-thumbnail.png": {
+    "webp": "december-deadline-thumbnail-1536.webp",
+    "og": "og-december-deadline-thumbnail.jpg"
+  },
+  "december-deadline-body.png": {
+    "webp": "december-deadline-body-1400.webp",
+    "og": null
+  },
+  "policy-loan-2027-thumbnail.png": {
+    "webp": "policy-loan-2027-thumbnail-1536.webp",
+    "og": "og-policy-loan-2027-thumbnail.jpg"
+  },
+  "policy-loan-2027-body.png": {
+    "webp": "policy-loan-2027-body-1400.webp",
+    "og": null
+  },
+  "cake-presale-thumbnail.png": {
+    "webp": "cake-presale-thumbnail-1536.webp",
+    "og": "og-cake-presale-thumbnail.jpg"
+  },
+  "cake-presale-body.png": {
+    "webp": "cake-presale-body-1400.webp",
+    "og": null
   }
 }
