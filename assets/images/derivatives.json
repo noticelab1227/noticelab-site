@@ -828,5 +828,29 @@
   "tops-sentence-body2.png": {
     "webp": "tops-sentence-body2-1086.webp",
     "og": null
+  },
+  "neighborhood-density-thumbnail.png": {
+    "webp": "neighborhood-density-thumbnail-1086.webp",
+    "og": "og-neighborhood-density-thumbnail.jpg"
+  },
+  "gas-bill-split-thumbnail.png": {
+    "webp": "gas-bill-split-thumbnail-1086.webp",
+    "og": "og-gas-bill-split-thumbnail.jpg"
+  },
+  "sponsored-disclosure-thumbnail.png": {
+    "webp": "sponsored-disclosure-thumbnail-1086.webp",
+    "og": "og-sponsored-disclosure-thumbnail.jpg"
+  },
+  "neighborhood-density-body.png": {
+    "webp": "neighborhood-density-body-1400.webp",
+    "og": null
+  },
+  "gas-bill-split-body.png": {
+    "webp": "gas-bill-split-body-1400.webp",
+    "og": null
+  },
+  "sponsored-disclosure-body.png": {
+    "webp": "sponsored-disclosure-body-1400.webp",
+    "og": null
   }
 }
