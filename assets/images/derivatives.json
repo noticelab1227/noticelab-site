@@ -852,5 +852,29 @@
   "sponsored-disclosure-body.png": {
     "webp": "sponsored-disclosure-body-1400.webp",
     "og": null
+  },
+  "a4-notice-thumbnail.png": {
+    "webp": "a4-notice-thumbnail-1086.webp",
+    "og": "og-a4-notice-thumbnail.jpg"
+  },
+  "december-money-three-thumbnail.png": {
+    "webp": "december-money-three-thumbnail-1086.webp",
+    "og": "og-december-money-three-thumbnail.jpg"
+  },
+  "inquiry-cost-thumbnail.png": {
+    "webp": "inquiry-cost-thumbnail-1086.webp",
+    "og": "og-inquiry-cost-thumbnail.jpg"
+  },
+  "a4-notice-body.png": {
+    "webp": "a4-notice-body-1086.webp",
+    "og": null
+  },
+  "december-money-three-body.png": {
+    "webp": "december-money-three-body-1086.webp",
+    "og": null
+  },
+  "inquiry-cost-body.png": {
+    "webp": "inquiry-cost-body-1086.webp",
+    "og": null
   }
 }
