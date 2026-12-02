@@ -900,5 +900,29 @@
   "geo-price-body.png": {
     "webp": "geo-price-body-1400.webp",
     "og": null
+  },
+  "powerlink-word-thumbnail.png": {
+    "webp": "powerlink-word-thumbnail-1197.webp",
+    "og": "og-powerlink-word-thumbnail.jpg"
+  },
+  "notice-paper-thumbnail.png": {
+    "webp": "notice-paper-thumbnail-1086.webp",
+    "og": "og-notice-paper-thumbnail.jpg"
+  },
+  "click-index-thumbnail.png": {
+    "webp": "click-index-thumbnail-1086.webp",
+    "og": "og-click-index-thumbnail.jpg"
+  },
+  "powerlink-word-body.png": {
+    "webp": "powerlink-word-body-1086.webp",
+    "og": null
+  },
+  "notice-paper-body.png": {
+    "webp": "notice-paper-body-1086.webp",
+    "og": null
+  },
+  "click-index-body.png": {
+    "webp": "click-index-body-1086.webp",
+    "og": null
   }
 }
