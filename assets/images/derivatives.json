@@ -876,5 +876,29 @@
   "cake-presale-body.png": {
     "webp": "cake-presale-body-1400.webp",
     "og": null
+  },
+  "foreign-tourists-thumbnail.png": {
+    "webp": "foreign-tourists-thumbnail-1536.webp",
+    "og": "og-foreign-tourists-thumbnail.jpg"
+  },
+  "foreign-tourists-body.png": {
+    "webp": "foreign-tourists-body-1400.webp",
+    "og": null
+  },
+  "budget-2027-thumbnail.png": {
+    "webp": "budget-2027-thumbnail-1536.webp",
+    "og": "og-budget-2027-thumbnail.jpg"
+  },
+  "budget-2027-body.png": {
+    "webp": "budget-2027-body-1400.webp",
+    "og": null
+  },
+  "rainy-takeout-thumbnail.png": {
+    "webp": "rainy-takeout-thumbnail-1536.webp",
+    "og": "og-rainy-takeout-thumbnail.jpg"
+  },
+  "rainy-takeout-body.png": {
+    "webp": "rainy-takeout-body-1400.webp",
+    "og": null
   }
 }
