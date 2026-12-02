@@ -876,5 +876,29 @@
   "inquiry-cost-body.png": {
     "webp": "inquiry-cost-body-1086.webp",
     "og": null
+  },
+  "ai-product-shelf-thumbnail.png": {
+    "webp": "ai-product-shelf-thumbnail-1600.webp",
+    "og": "og-ai-product-shelf-thumbnail.jpg"
+  },
+  "cpi-split-thumbnail.png": {
+    "webp": "cpi-split-thumbnail-1600.webp",
+    "og": "og-cpi-split-thumbnail.jpg"
+  },
+  "geo-price-thumbnail.png": {
+    "webp": "geo-price-thumbnail-1600.webp",
+    "og": "og-geo-price-thumbnail.jpg"
+  },
+  "ai-product-shelf-body.png": {
+    "webp": "ai-product-shelf-body-1400.webp",
+    "og": null
+  },
+  "cpi-split-body.png": {
+    "webp": "cpi-split-body-1400.webp",
+    "og": null
+  },
+  "geo-price-body.png": {
+    "webp": "geo-price-body-1400.webp",
+    "og": null
   }
 }
