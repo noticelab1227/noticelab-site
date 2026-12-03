@@ -948,5 +948,29 @@
   "naver-square-closed-body.png": {
     "webp": "naver-square-closed-body-1086.webp",
     "og": null
+  },
+  "place-benefit-list-thumbnail.png": {
+    "webp": "place-benefit-list-thumbnail-1086.webp",
+    "og": "og-place-benefit-list-thumbnail.jpg"
+  },
+  "place-benefit-list-body.png": {
+    "webp": "place-benefit-list-body-1086.webp",
+    "og": null
+  },
+  "delivery-prepay-fee-thumbnail.png": {
+    "webp": "delivery-prepay-fee-thumbnail-1086.webp",
+    "og": "og-delivery-prepay-fee-thumbnail.jpg"
+  },
+  "delivery-prepay-fee-body.png": {
+    "webp": "delivery-prepay-fee-body-1086.webp",
+    "og": null
+  },
+  "review-agency-contract-thumbnail.png": {
+    "webp": "review-agency-contract-thumbnail-1086.webp",
+    "og": "og-review-agency-contract-thumbnail.jpg"
+  },
+  "review-agency-contract-body.png": {
+    "webp": "review-agency-contract-body-1086.webp",
+    "og": null
   }
 }
