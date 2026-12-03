@@ -924,5 +924,29 @@
   "click-index-body.png": {
     "webp": "click-index-body-1086.webp",
     "og": null
+  },
+  "search-update-desk-thumbnail.png": {
+    "webp": "search-update-desk-thumbnail-1086.webp",
+    "og": "og-search-update-desk-thumbnail.jpg"
+  },
+  "pos-ranking-thumbnail.png": {
+    "webp": "pos-ranking-thumbnail-1086.webp",
+    "og": "og-pos-ranking-thumbnail.jpg"
+  },
+  "naver-square-closed-thumbnail.png": {
+    "webp": "naver-square-closed-thumbnail-1086.webp",
+    "og": "og-naver-square-closed-thumbnail.jpg"
+  },
+  "search-update-desk-body.png": {
+    "webp": "search-update-desk-body-1086.webp",
+    "og": null
+  },
+  "pos-ranking-body.png": {
+    "webp": "pos-ranking-body-1086.webp",
+    "og": null
+  },
+  "naver-square-closed-body.png": {
+    "webp": "naver-square-closed-body-1086.webp",
+    "og": null
   }
 }
