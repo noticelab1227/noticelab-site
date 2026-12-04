@@ -900,5 +900,29 @@
   "rainy-takeout-body.png": {
     "webp": "rainy-takeout-body-1400.webp",
     "og": null
+  },
+  "golmok-arcade-thumbnail.png": {
+    "webp": "golmok-arcade-thumbnail-1122.webp",
+    "og": "og-golmok-arcade-thumbnail.jpg"
+  },
+  "golmok-arcade-body.png": {
+    "webp": "golmok-arcade-body-1086.webp",
+    "og": null
+  },
+  "prospect-online-gap-thumbnail.png": {
+    "webp": "prospect-online-gap-thumbnail-1122.webp",
+    "og": "og-prospect-online-gap-thumbnail.jpg"
+  },
+  "prospect-online-gap-body.png": {
+    "webp": "prospect-online-gap-body-1122.webp",
+    "og": null
+  },
+  "woori-loan-thumbnail.png": {
+    "webp": "woori-loan-thumbnail-1122.webp",
+    "og": "og-woori-loan-thumbnail.jpg"
+  },
+  "woori-loan-body.png": {
+    "webp": "woori-loan-body-1086.webp",
+    "og": null
   }
 }
