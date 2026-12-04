@@ -972,5 +972,29 @@
   "review-agency-contract-body.png": {
     "webp": "review-agency-contract-body-1086.webp",
     "og": null
+  },
+  "onnuri-gift-thumbnail.png": {
+    "webp": "onnuri-gift-thumbnail-1200.webp",
+    "og": "og-onnuri-gift-thumbnail.jpg"
+  },
+  "naverpay-dec5-thumbnail.png": {
+    "webp": "naverpay-dec5-thumbnail-1108.webp",
+    "og": "og-naverpay-dec5-thumbnail.jpg"
+  },
+  "onnuri-gift-body.png": {
+    "webp": "onnuri-gift-body-1200.webp",
+    "og": null
+  },
+  "naverpay-dec5-body.png": {
+    "webp": "naverpay-dec5-body-1021.webp",
+    "og": null
+  },
+  "google-map-walk-thumbnail.png": {
+    "webp": "google-map-walk-thumbnail-1021.webp",
+    "og": "og-google-map-walk-thumbnail.jpg"
+  },
+  "google-map-walk-body.png": {
+    "webp": "google-map-walk-body-1021.webp",
+    "og": null
   }
 }
