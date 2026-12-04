@@ -996,5 +996,29 @@
   "google-map-walk-body.png": {
     "webp": "google-map-walk-body-1021.webp",
     "og": null
+  },
+  "ai-local-pack-thumbnail.png": {
+    "webp": "ai-local-pack-thumbnail-1086.webp",
+    "og": "og-ai-local-pack-thumbnail.jpg"
+  },
+  "ai-local-pack-body.png": {
+    "webp": "ai-local-pack-body-1086.webp",
+    "og": null
+  },
+  "tax-reversal-thumbnail.png": {
+    "webp": "tax-reversal-thumbnail-1086.webp",
+    "og": "og-tax-reversal-thumbnail.jpg"
+  },
+  "tax-reversal-body.png": {
+    "webp": "tax-reversal-body-1086.webp",
+    "og": null
+  },
+  "advboost-report-thumbnail.png": {
+    "webp": "advboost-report-thumbnail-1086.webp",
+    "og": "og-advboost-report-thumbnail.jpg"
+  },
+  "advboost-report-body.png": {
+    "webp": "advboost-report-body-1400.webp",
+    "og": null
   }
 }
