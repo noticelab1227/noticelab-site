@@ -1020,5 +1020,29 @@
   "advboost-report-body.png": {
     "webp": "advboost-report-body-1400.webp",
     "og": null
+  },
+  "yongin-market-day-thumbnail.png": {
+    "webp": "yongin-market-day-thumbnail-1448.webp",
+    "og": "og-yongin-market-day-thumbnail.jpg"
+  },
+  "yongin-market-day-body.png": {
+    "webp": "yongin-market-day-body-1086.webp",
+    "og": null
+  },
+  "homeparty-menu-thumbnail.png": {
+    "webp": "homeparty-menu-thumbnail-1086.webp",
+    "og": "og-homeparty-menu-thumbnail.jpg"
+  },
+  "homeparty-menu-body.png": {
+    "webp": "homeparty-menu-body-1086.webp",
+    "og": null
+  },
+  "visiting-consult-thumbnail.png": {
+    "webp": "visiting-consult-thumbnail-1086.webp",
+    "og": "og-visiting-consult-thumbnail.jpg"
+  },
+  "visiting-consult-body.png": {
+    "webp": "visiting-consult-body-1086.webp",
+    "og": null
   }
 }
