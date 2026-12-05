@@ -5,8 +5,32 @@
     <link>https://noticelab.pages.dev/insights/</link>
     <description>노티스랩은 소상공인과 기업을 위한 광고·브랜드 마케팅 전문기업입니다. 네이버 플레이스·블로그 홍보, 경영컨설팅, 영상 및 시각디자인 서비스를 제공합니다.</description>
     <language>ko-KR</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:35:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 08:30:00 +0900</lastBuildDate>
     <atom:link href="https://noticelab.pages.dev/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>예약 페이지에서 &#x27;취소&#x27;를 못 찾게 만들면 예약이 늘까요</title>
+      <link>https://noticelab.pages.dev/insights/dark-pattern-reservation-page/</link>
+      <guid isPermaLink="true">https://noticelab.pages.dev/insights/dark-pattern-reservation-page/</guid>
+      <category>전환·대행 기준</category>
+      <pubDate>Sun, 06 Dec 2026 08:30:00 +0900</pubDate>
+      <description>공정거래위원회가 10월 6일 다크패턴 13개 유형 가이드라인을 배포했습니다. 예약금과 추가비, 취소 버튼, 미리 체크된 옵션이 걸리는 자리와 대행사에 맡겨도 책임이 남는 이유를 정리했습니다.</description>
+    </item>
+    <item>
+      <title>24일에 닿으려면 12월 21일까지 부쳐야 합니다, 크리스마스 택배 마감표</title>
+      <link>https://noticelab.pages.dev/insights/christmas-parcel-deadline-table/</link>
+      <guid isPermaLink="true">https://noticelab.pages.dev/insights/christmas-parcel-deadline-table/</guid>
+      <category>시장·제작 방식</category>
+      <pubDate>Sun, 06 Dec 2026 08:20:00 +0900</pubDate>
+      <description>올해 성탄절은 금요일이라 25일부터 사흘 연휴입니다. 우체국 일반소포 12월 21일, 등기 23일, 일반우편 18일. 공식 소요일로 역산한 마감표를 우리 가게 주문 마감표로 바꾸는 방법입니다.</description>
+    </item>
+    <item>
+      <title>&#x27;이번 주말 용인, 애 데리고 갈 만한 데&#x27;를 AI가 예약합니다</title>
+      <link>https://noticelab.pages.dev/insights/ai-agent-booking-local-info/</link>
+      <guid isPermaLink="true">https://noticelab.pages.dev/insights/ai-agent-booking-local-info/</guid>
+      <category>지역·검색 전략</category>
+      <pubDate>Sun, 06 Dec 2026 08:10:00 +0900</pubDate>
+      <description>네이버는 연내 개인형 AI 에이전트 앱을, 카카오는 12월 카나나 스페이스 시험을 시작합니다. 손님 질문이 길어질수록 가게 정보가 문장으로 있어야 답에 들어갑니다. 오늘 채울 네 칸을 정리했습니다.</description>
+    </item>
     <item>
       <title>정부는 &#x27;찾아가는 상담사&#x27;에 135억을 넣었습니다 — 우리 가게에 오는 상담은 왜 견적서부터일까</title>
       <link>https://noticelab.pages.dev/insights/visiting-consultant-135-agency-quote/</link>

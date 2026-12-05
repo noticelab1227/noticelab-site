@@ -1044,5 +1044,29 @@
   "visiting-consult-body.png": {
     "webp": "visiting-consult-body-1086.webp",
     "og": null
+  },
+  "ai-agent-booking-thumbnail.png": {
+    "webp": "ai-agent-booking-thumbnail-1086.webp",
+    "og": "og-ai-agent-booking-thumbnail.jpg"
+  },
+  "ai-agent-booking-body.png": {
+    "webp": "ai-agent-booking-body-1086.webp",
+    "og": null
+  },
+  "christmas-parcel-thumbnail.png": {
+    "webp": "christmas-parcel-thumbnail-1086.webp",
+    "og": "og-christmas-parcel-thumbnail.jpg"
+  },
+  "christmas-parcel-body.png": {
+    "webp": "christmas-parcel-body-1086.webp",
+    "og": null
+  },
+  "dark-pattern-thumbnail.png": {
+    "webp": "dark-pattern-thumbnail-1086.webp",
+    "og": "og-dark-pattern-thumbnail.jpg"
+  },
+  "dark-pattern-body.png": {
+    "webp": "dark-pattern-body-1086.webp",
+    "og": null
   }
 }

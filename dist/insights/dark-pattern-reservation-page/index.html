@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>예약 페이지에서 '취소'를 못 찾게 만들면 예약이 늘까요 | NOTICE LAB</title>
+<meta name="description" content="공정거래위원회가 10월 6일 다크패턴 13개 유형 가이드라인을 배포했습니다. 예약금과 추가비, 취소 버튼, 미리 체크된 옵션이 걸리는 자리와 대행사에 맡겨도 책임이 남는 이유를 정리했습니다.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="NOTICE LAB">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://noticelab.pages.dev/insights/dark-pattern-reservation-page/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="NOTICE LAB">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="예약 페이지에서 '취소'를 못 찾게 만들면 예약이 늘까요">
+<meta property="og:description" content="공정거래위원회가 10월 6일 다크패턴 13개 유형 가이드라인을 배포했습니다. 예약금과 추가비, 취소 버튼, 미리 체크된 옵션이 걸리는 자리와 대행사에 맡겨도 책임이 남는 이유를 정리했습니다.">
+<meta property="og:url" content="https://noticelab.pages.dev/insights/dark-pattern-reservation-page/">
+<meta property="og:image" content="https://noticelab.pages.dev/assets/images/og-dark-pattern-thumbnail.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="취소 버튼을 숨긴 예약 페이지, 예약이 아니라 과태료가 늘어납니다">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="예약 페이지에서 '취소'를 못 찾게 만들면 예약이 늘까요">
+<meta name="twitter:description" content="공정거래위원회가 10월 6일 다크패턴 13개 유형 가이드라인을 배포했습니다. 예약금과 추가비, 취소 버튼, 미리 체크된 옵션이 걸리는 자리와 대행사에 맡겨도 책임이 남는 이유를 정리했습니다.">
+<meta name="twitter:image" content="https://noticelab.pages.dev/assets/images/og-dark-pattern-thumbnail.jpg">
+<meta name="google-site-verification" content="8lNAgSQtSbjfogpFWahgRxSOPI7ny4AQVYZhbtRlh0k">
+<meta name="google-site-verification" content="BovIgHhduOAlDU-Ko6QmQ0eEtTw2BeddDCCzGDa41Qo">
+<meta name="naver-site-verification" content="96a2e5b179f30e42b8f2b4504fd5e21fd85bef22">
+<meta property="article:published_time" content="2026-12-06T08:30:00+09:00">
+<meta property="article:modified_time" content="2026-12-06T08:30:00+09:00">
+<meta property="article:section" content="전환·대행 기준">
+<meta name="keywords" content="다크패턴 가이드라인, 공정거래위원회, 전자상거래법 21조의2, 예약 취소 버튼, 순차공개 가격, 사전선택, 대행사 책임, 예약 전환">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/images/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../../assets/images/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="NOTICE LAB 인사이트" href="../../rss.xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="../../assets/css/style.css?v=19">
+<script>document.documentElement.classList.add('js');</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "예약 페이지에서 '취소'를 못 찾게 만들면 예약이 늘까요",
+  "description": "공정거래위원회가 10월 6일 다크패턴 13개 유형 가이드라인을 배포했습니다. 예약금과 추가비, 취소 버튼, 미리 체크된 옵션이 걸리는 자리와 대행사에 맡겨도 책임이 남는 이유를 정리했습니다.",
+  "image": [
+    "https://noticelab.pages.dev/assets/images/og-dark-pattern-thumbnail.jpg"
+  ],
+  "datePublished": "2026-12-06T08:30:00+09:00",
+  "dateModified": "2026-12-06T08:30:00+09:00",
+  "inLanguage": "ko-KR",
+  "articleSection": "전환·대행 기준",
+  "keywords": "다크패턴 가이드라인, 공정거래위원회, 전자상거래법 21조의2, 예약 취소 버튼, 순차공개 가격, 사전선택, 대행사 책임, 예약 전환",
+  "wordCount": 2174,
+  "isAccessibleForFree": true,
+  "author": {
+    "@type": "Organization",
+    "name": "NOTICE LAB",
+    "url": "https://noticelab.pages.dev/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "NOTICE LAB",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://noticelab.pages.dev/assets/images/logo.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://noticelab.pages.dev/insights/dark-pattern-reservation-page/"
+  },
+  "isPartOf": {
+    "@id": "https://noticelab.pages.dev/insights/#blog"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "우리 가게도 다크패턴 규제를 받나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "온라인에서 예약이나 주문을 받는 사업자라면 적용 대상입니다. 다만 네이버 예약처럼 플랫폼이 운영하는 화면은 플랫폼이 고칠 몫이고, 직접 만든 페이지와 폼은 우리가 봐야 합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "취소 버튼을 첫 화면에 두면 예약이 줄지 않나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "줄 수 있습니다. 대신 취소 때문에 생기는 분쟁과 악성 리뷰가 줄어듭니다. 예약을 붙잡아 두는 것보다, 취소하고도 다시 오게 만드는 편이 오래 갑니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "대행사가 만든 화면인데 우리가 책임을 지나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "의뢰한 사업자도 책임을 부담합니다. 그래서 계약서에 화면 변경 전 확인 조항을 넣고, 체험단 표시 책임을 대행사가 1차로 점검하게 정해 두는 편이 안전합니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "홈",
+      "item": "https://noticelab.pages.dev/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "인사이트",
+      "item": "https://noticelab.pages.dev/insights/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "예약 페이지에서 '취소'를 못 찾게 만들면 예약이 늘까요",
+      "item": "https://noticelab.pages.dev/insights/dark-pattern-reservation-page/"
+    }
+  ]
+}
+</script>
+</head>
+<body class="page-post">
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<header class="site-header" id="site-header">
+  <a class="brand" href="../../" aria-label="NOTICE LAB 노티스랩 홈">
+    <svg class="brand-mark" viewBox="0 0 391 194" fill="none" aria-hidden="true" focusable="false">
+      <path d="M0 0h40l125 193h-40z" fill="currentColor"/>
+      <rect width="40" height="193" fill="currentColor"/>
+      <rect x="125" width="40" height="193" fill="currentColor"/>
+      <rect x="201" width="40" height="193" fill="currentColor"/>
+      <rect x="201" y="157" width="126" height="36" fill="currentColor"/>
+      <rect x="353" y="156" width="38" height="38" fill="#FF382C"/>
+    </svg>
+    <span class="brand-word">NOTICE LAB</span>
+  </a>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span class="ticker-item">BRAND MARKETING &amp; BUSINESS CONSULTING</span>
+      <span class="ticker-sep">·</span>
+      <span class="ticker-item">NOTICE LAB — 조회수가 아닌 매출을 연구합니다</span>
+      <span class="ticker-sep">·</span>
+      <span class="ticker-item">SEO / GEO / PLACE / CONTENT / DESIGN</span>
+      <span class="ticker-sep">·</span>
+      <span class="ticker-item">BRAND MARKETING &amp; BUSINESS CONSULTING</span>
+      <span class="ticker-sep">·</span>
+      <span class="ticker-item">NOTICE LAB — 조회수가 아닌 매출을 연구합니다</span>
+      <span class="ticker-sep">·</span>
+      <span class="ticker-item">SEO / GEO / PLACE / CONTENT / DESIGN</span>
+      <span class="ticker-sep">·</span>
+    </div>
+  </div>
+
+  <div class="header-tools">
+    <button class="menu-toggle" type="button" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="메뉴 열기">
+      <span class="menu-label">MENU</span>
+      <span class="menu-label menu-label--close">CLOSE</span>
+    </button>
+    <a class="btn-talk" href="https://pf.kakao.com/_xdMIvX/chat" target="_blank" rel="noopener noreferrer">TALK<span class="btn-talk-arrow" aria-hidden="true">→</span><span class="sr-only"> (카카오톡 채널, 새 탭에서 열림)</span></a>
+  </div>
+</header>
+
+<div class="nav-overlay" id="site-nav">
+  <p class="nav-topline"><span>INDEX</span><span>NOTICE LAB — 노티스랩</span></p>
+  <div class="nav-overlay-inner">
+    <nav class="nav-main" aria-label="주 메뉴">
+      <ol class="nav-list">
+        <li class="nav-item"><a class="nav-link" href="../../"><span class="nav-no">01</span><span class="nav-en">HOME</span><span class="nav-ko">홈</span><span class="nav-arrow" aria-hidden="true">→</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="../../portfolio/"><span class="nav-no">02</span><span class="nav-en">INDUSTRY DESIGN</span><span class="nav-ko">업종별 설계</span><span class="nav-arrow" aria-hidden="true">→</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="../../#free-check"><span class="nav-no">03</span><span class="nav-en">FREE CHECK</span><span class="nav-ko">무료 점검</span><span class="nav-arrow" aria-hidden="true">→</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="../../#services"><span class="nav-no">04</span><span class="nav-en">WHAT WE DO</span><span class="nav-ko">서비스</span><span class="nav-arrow" aria-hidden="true">→</span></a></li>
+        <li class="nav-sub-item"><ul class="nav-sub"><li><a href="../../marketing/">광고·마케팅</a></li><li><a href="../../consulting/">경영컨설팅</a></li><li><a href="../../studio/">콘텐츠·디자인</a></li></ul></li>
+        <li class="nav-item"><a class="nav-link" href="../../#pricing"><span class="nav-no">05</span><span class="nav-en">PRICING</span><span class="nav-ko">기준 가격</span><span class="nav-arrow" aria-hidden="true">→</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="../../#experience"><span class="nav-no">06</span><span class="nav-en">OUR EXPERIENCE</span><span class="nav-ko">대표 경험</span><span class="nav-arrow" aria-hidden="true">→</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="../../#process" aria-current="page"><span class="nav-no">07</span><span class="nav-en">INSIGHT &amp; PROCESS</span><span class="nav-ko">연구 노트</span><span class="nav-arrow" aria-hidden="true">→</span></a></li>
+        <li class="nav-item"><a class="nav-link" href="../../#contact"><span class="nav-no">08</span><span class="nav-en">LET&#x27;S TALK</span><span class="nav-ko">상담</span><span class="nav-arrow" aria-hidden="true">→</span></a></li>
+      </ol>
+    </nav>
+    <div class="nav-meta">
+      <div class="nav-meta-col">
+        <p class="nav-meta-label">CONSULT</p>
+        <a href="https://pf.kakao.com/_xdMIvX/chat" target="_blank" rel="noopener noreferrer">카카오톡으로 견적 문의 →</a>
+        <a href="tel:010-2000-0239">010-2000-0239</a>
+        <a href="mailto:noticelab@naver.com">noticelab@naver.com</a>
+      </div>
+      <div class="nav-meta-col">
+        <p class="nav-meta-label">PAGES</p>
+        <a href="../../portfolio/">업종별 설계</a><a href="../../about/">기업 소개</a><a href="../../insights/">인사이트</a><a href="../../contact/">상담 안내</a><a href="../../privacy/">개인정보처리방침</a><a href="../../rss.xml">RSS 구독</a>
+      </div>
+      <div class="nav-meta-col">
+        <p class="nav-meta-label">STUDIO</p>
+        <p>경기도 용인시 처인구 포곡읍</p>
+        <p>사업자등록번호 266-76-00532</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+<article class="post">
+  <header class="post-hero">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="../../">홈</a><span aria-hidden="true">/</span>
+        <a href="../../insights/">인사이트</a><span aria-hidden="true">/</span>
+        <span aria-current="page">전환·대행 기준</span>
+      </nav>
+
+      <p class="post-meta">
+        <span class="post-cat">전환·대행 기준</span>
+        <span class="post-sep" aria-hidden="true">/</span>
+        <time datetime="2026-12-06T08:30:00+09:00">2026년 12월 06일</time>
+        <span class="post-sep" aria-hidden="true">/</span>
+        <span>READ 5 MIN</span>
+      </p>
+
+      <h1 class="post-title">예약 페이지에서 &#x27;취소&#x27;를 못 찾게 만들면 예약이 늘까요</h1>
+      <p class="post-lede">공정거래위원회가 10월 6일 다크패턴 13개 유형 가이드라인을 배포했습니다. 예약금과 추가비, 취소 버튼, 미리 체크된 옵션이 걸리는 자리와 대행사에 맡겨도 책임이 남는 이유를 정리했습니다.</p>
+    </div>
+  </header>
+
+  <div class="post-media"><picture><source type="image/webp" srcset="../../assets/images/dark-pattern-thumbnail-1086.webp" sizes="100vw"><img src="../../assets/images/dark-pattern-thumbnail.png" alt="카페 테이블 위 태블릿으로 예약 화면을 확인하는 사장님의 손" width="1086" height="1448" loading="eager" decoding="async" fetchpriority="high" class="post-cover-img"></picture></div>
+
+  <div class="post-paper">
+    <div class="wrap post-layout">
+      <aside class="post-aside">
+        <nav class="toc is-collapsed" aria-label="이 글의 목차">
+  <button class="toc-toggle" type="button" aria-expanded="false" aria-controls="toc-panel">
+    <span class="toc-toggle-text">목차 보기 <span class="toc-toggle-count">(5)</span></span>
+    <span class="toc-toggle-icon" aria-hidden="true"></span>
+  </button>
+  <div class="toc-panel" id="toc-panel">
+    <p class="toc-title">CONTENTS</p>
+    <ol class="toc-list"><li><a href="#전환율을-올린다고-만든-화면이-걸리는-자리">전환율을 올린다고 만든 화면이 걸리는 자리</a></li><li><a href="#대행사에-맡겨도-책임은-남습니다">대행사에 맡겨도 책임은 남습니다</a></li><li><a href="#오늘-5분이면-되는-점검">오늘 5분이면 되는 점검</a></li><li><a href="#짚어-둘-한계">짚어 둘 한계</a></li><li><a href="#자주-묻는-질문">자주 묻는 질문</a></li></ol>
+    <a class="toc-cta" href="https://pf.kakao.com/_xdMIvX/chat" target="_blank" rel="noopener noreferrer">카카오톡으로 질문하기 <span aria-hidden="true">→</span></a>
+  </div>
+</nav>
+      </aside>
+
+      <div class="post-main">
+        <div class="article">
+          <p>연말 예약을 받는 이번 주, 대행사가 만들어 준 예약 페이지를 한 번 열어 보세요. &#x27;취소&#x27;가 몇 번 눌러야 나오는지.</p>
+<p>그 위치가 매출이 아니라 과태료를 가를 수 있습니다. 공정거래위원회가 10월 6일 내놓은 가이드라인이 그 기준을 꽤 구체적으로 그어 놓았거든요.</p>
+<p><strong>한 줄로 정리하면</strong></p>
+<ul><li>공정위가 2026년 10월 6일 「다크패턴 방지를 위한 온라인 인터페이스 운영 가이드라인」을 배포했습니다. 유형은 4개 범주, 13개입니다</li><li>전자상거래법 제21조의2는 순차공개 가격책정, 특정옵션 사전선택, 잘못된 계층구조, 취소·탈퇴 방해, 반복간섭 5가지를 금지합니다. 여기에 기존 7개 유형을 더해 13개가 됩니다</li><li>과태료는 유형에 따라 1천만 원 이하, 거짓·기만 행위는 2천만 원 이하입니다</li><li>2025년 9월 합동 모니터링에서 36개 사업자의 45건이 시정 대상이 됐고, 취소·탈퇴 방해가 15건으로 가장 많았습니다(매일경제 2026.11.27)</li><li>광고대행사에 맡겨도, 의뢰한 사업자가 책임을 부담합니다</li></ul>
+<aside class="cta-box cta-box--top" aria-label="무료 점검·견적 문의">
+  <div class="cta-box-text">
+    <p class="cta-box-kicker">FREE CHECK <span aria-hidden="true">/</span> 무료 3가지 점검</p>
+    <p class="cta-box-title">가게 이름이나 채널 링크만 보내 주시면, 빠진 정보와 바로 고칠 3가지를 정리해 드립니다.</p>
+    <p class="cta-box-sub">0원 · 카톡으로 전달하면 24시간 내 요약 · 영업 전화 없음</p>
+  </div>
+  <div class="cta-box-actions">
+    <a class="btn btn--solid" href="https://pf.kakao.com/_xdMIvX/chat" target="_blank" rel="noopener noreferrer">
+      카톡으로 3가지 무료 점검<span aria-hidden="true"> →</span><span class="sr-only"> (카카오톡 채널, 새 탭에서 열림)</span>
+    </a>
+  </div>
+</aside>
+<h2 id="전환율을-올린다고-만든-화면이-걸리는-자리">전환율을 올린다고 만든 화면이 걸리는 자리<a class="anchor" href="#전환율을-올린다고-만든-화면이-걸리는-자리" aria-label="전환율을 올린다고 만든 화면이 걸리는 자리 섹션 링크">#</a></h2>
+<p>예약 페이지는 보통 &#x27;전환&#x27;을 위해 만듭니다. 예약 버튼을 크게, 취소 안내를 작게, 옵션은 미리 체크되게. 그런데 가이드라인은 바로 그 지점들을 짚습니다.</p>
+<div class="table-wrap" data-cols="4"><table><thead><tr><th>화면</th><th>흔한 설계</th><th>가이드라인의 기준</th><th>우리 가게에서 볼 것</th></tr></thead><tbody><tr><td data-label="화면">예약금·추가비</td><td data-label="흔한 설계">첫 화면엔 예약금만, 결제 때 봉사료·주차비 추가</td><td data-label="가이드라인의 기준">첫 화면에 필수 총액, 어려우면 빠진 항목과 이유를 알림</td><td data-label="우리 가게에서 볼 것">예약 첫 화면과 결제 화면의 금액이 같은가</td></tr><tr><td data-label="화면">옵션 선택</td><td data-label="흔한 설계">케이크·꽃·보험을 미리 체크</td><td data-label="가이드라인의 기준">소비자가 직접 선택하게, 사전선택 금지</td><td data-label="우리 가게에서 볼 것">기본값이 &#x27;선택 안 함&#x27;인가</td></tr><tr><td data-label="화면">취소·환불</td><td data-label="흔한 설계">채팅 상담으로만, 또는 설정 안쪽에 버튼</td><td data-label="가이드라인의 기준">한 번 클릭으로 닿는 위치에, 구매와 같은 방법으로</td><td data-label="우리 가게에서 볼 것">취소가 예약보다 복잡하지 않은가</td></tr><tr><td data-label="화면">해지</td><td data-label="흔한 설계">설문 5문항, 챗봇 응대만</td><td data-label="가이드라인의 기준">설문 강제와 챗봇만 허용은 방해에 해당할 수 있음</td><td data-label="우리 가게에서 볼 것">취소가 예약보다 클릭이 많지 않은가</td></tr><tr><td data-label="화면">후기</td><td data-label="흔한 설계">체험단 대가를 숨김</td><td data-label="가이드라인의 기준">대가를 밝혀야 함, 의뢰한 사업자와 대행사 모두 책임</td><td data-label="우리 가게에서 볼 것">협찬 표시가 첫 줄에 있는가</td></tr></tbody></table></div>
+<p>표에서 가장 많이 걸리는 건 첫 줄입니다. 예약금 3만 원을 크게 쓰고, 현장에서 봉사료와 주차비를 더 받는 구조요. 손님이 결제 직전에 느끼는 배신감은 그 금액보다 큽니다. 취소 버튼을 숨겨서 얻는 예약은 한 번이고, 잃는 손님은 그 뒤로 계속됩니다.</p>
+<p>연말에는 예약금 선결제가 늘어나는 시기라 이 부분이 더 자주 문제가 됩니다. 크리스마스 이브 단체 예약처럼 금액이 큰 건은 특히요. 첫 화면에 총액이 보이면 손님이 비교하고, 비교하고도 예약하면 취소율이 낮아집니다.</p>
+<h2 id="대행사에-맡겨도-책임은-남습니다">대행사에 맡겨도 책임은 남습니다<a class="anchor" href="#대행사에-맡겨도-책임은-남습니다" aria-label="대행사에 맡겨도 책임은 남습니다 섹션 링크">#</a></h2>
+<p>가이드라인은 거짓 추천 항목에서 이렇게 정리합니다. 광고대행업자 등에게 의뢰해 실행에 옮긴 경우, <strong>의뢰한 사업자와 광고대행업자 모두 법 위반 책임을 부담합니다.</strong></p>
+<p>계약서에 이 한 줄이 없으면, 나중에 문제가 됐을 때 &quot;대행사가 만든 화면&quot;이라는 말이 방어가 되지 않습니다. 반대로 이 한 줄이 있으면 대행사도 화면을 바꾸기 전에 확인을 받습니다.</p>
+<ul><li>&quot;예약·결제 화면은 전자상거래법 제21조의2와 공정위 가이드라인을 따르며, 화면 변경 전 사업주 확인을 받는다&quot;</li><li>&quot;광고성 후기와 체험단 게시물에는 경제적 대가를 표시하고, 표시 책임은 대행사가 1차로 점검한다&quot;</li></ul>
+<p>계약서에 새 조항을 넣는 게 부담스러우면, 카톡으로 이 두 줄을 남겨 두는 것만으로도 다릅니다. 나중에 기준이 생깁니다. 대행 계약서에서 어떤 문장을 남길지는 <a href="https://noticelab.pages.dev/insights/review-agency-guarantee-four-lines/" target="_blank" rel="noopener noreferrer">보장형 계약서의 네 줄<span class="sr-only"> (새 탭에서 열림)</span></a>에서도 같은 기준으로 정리했습니다.</p>
+<h2 id="오늘-5분이면-되는-점검">오늘 5분이면 되는 점검<a class="anchor" href="#오늘-5분이면-되는-점검" aria-label="오늘 5분이면 되는 점검 섹션 링크">#</a></h2>
+<ol><li><strong>취소 버튼까지 몇 번 클릭인지 세어 봅니다.</strong> 예약이 3번이면 취소도 3번 안이어야 합니다.</li><li><strong>첫 화면 금액과 결제 금액을 비교합니다.</strong> 다르면 빠진 항목과 이유를 첫 화면에 적습니다.</li><li><strong>옵션 기본값을 봅니다.</strong> 미리 체크된 항목이 있으면 &#x27;선택 안 함&#x27;으로 바꿉니다.</li><li><strong>해지에 설문이나 상담을 강제하는지 봅니다.</strong> 강제라면 버튼 하나로 끝나게 고칩니다.</li><li><strong>체험단 글에 대가 표시가 있는지 봅니다.</strong> 없으면 다음 게시물부터 문구를 넣습니다.</li></ol>
+<figure class="post-figure"><picture><source type="image/webp" srcset="../../assets/images/dark-pattern-body-1086.webp"><img src="../../assets/images/dark-pattern-body.png" alt="가게 카운터에서 노트북으로 예약 페이지를 확인하는 사장님" width="1086" height="1448" loading="lazy" decoding="async" class="post-figure-img"></picture><figcaption>화면 설계는 대행사가 하고, 책임은 사장님에게 남습니다.</figcaption></figure>
+<h2 id="짚어-둘-한계">짚어 둘 한계<a class="anchor" href="#짚어-둘-한계" aria-label="짚어 둘 한계 섹션 링크">#</a></h2>
+<p>가이드라인 자체에 법적 구속력이 있는 건 아닙니다. 다만 공정위가 전자상거래법 위반 여부를 판단할 때 중요한 기준으로 씁니다. 제재도 유형마다 달라서, 모든 위반이 같은 과태료로 끝나지는 않습니다.</p>
+<p>또 네이버 예약이나 배달앱처럼 플랫폼이 운영하는 화면은 플랫폼이 고칠 몫입니다. 우리 가게가 직접 만든 예약 페이지, 주문 폼, 스마트스토어 상세페이지처럼 손이 닿는 곳부터 보면 됩니다.</p>
+<p>한 가지 더. 이 글은 &#x27;법적으로 문제없는 선&#x27;을 말하는 게 아닙니다. 취소를 어렵게 만들어 붙잡은 손님은 다시 오지 않습니다. 예약을 늘리는 가장 싼 방법은, 취소해도 다시 예약하고 싶은 가게가 되는 쪽입니다.</p>
+<p>우리 가게 예약 페이지에서 무엇부터 고쳐야 할지 모르겠으면, 가게 이름과 동네만 카톡으로 보내 주세요. 무료 가게진단에서 예약 동선과 화면을 같이 봅니다.</p>
+<p>👉 <a href="https://pf.kakao.com/_xdMIvX/chat" target="_blank" rel="noopener noreferrer">카카오톡 채널 &#x27;노티스랩&#x27;에서 무료 가게진단 받기<span class="sr-only"> (새 탭에서 열림)</span></a></p>
+<h2 id="자주-묻는-질문">자주 묻는 질문<a class="anchor" href="#자주-묻는-질문" aria-label="자주 묻는 질문 섹션 링크">#</a></h2>
+<h3 id="우리-가게도-다크패턴-규제를-받나요">우리 가게도 다크패턴 규제를 받나요?<a class="anchor" href="#우리-가게도-다크패턴-규제를-받나요" aria-label="우리 가게도 다크패턴 규제를 받나요? 섹션 링크">#</a></h3>
+<p>온라인에서 예약이나 주문을 받는 사업자라면 적용 대상입니다. 다만 네이버 예약처럼 플랫폼이 운영하는 화면은 플랫폼이 고칠 몫이고, 직접 만든 페이지와 폼은 우리가 봐야 합니다.</p>
+<h3 id="취소-버튼을-첫-화면에-두면-예약이-줄지-않나요">취소 버튼을 첫 화면에 두면 예약이 줄지 않나요?<a class="anchor" href="#취소-버튼을-첫-화면에-두면-예약이-줄지-않나요" aria-label="취소 버튼을 첫 화면에 두면 예약이 줄지 않나요? 섹션 링크">#</a></h3>
+<p>줄 수 있습니다. 대신 취소 때문에 생기는 분쟁과 악성 리뷰가 줄어듭니다. 예약을 붙잡아 두는 것보다, 취소하고도 다시 오게 만드는 편이 오래 갑니다.</p>
+<h3 id="대행사가-만든-화면인데-우리가-책임을-지나요">대행사가 만든 화면인데 우리가 책임을 지나요?<a class="anchor" href="#대행사가-만든-화면인데-우리가-책임을-지나요" aria-label="대행사가 만든 화면인데 우리가 책임을 지나요? 섹션 링크">#</a></h3>
+<p>의뢰한 사업자도 책임을 부담합니다. 그래서 계약서에 화면 변경 전 확인 조항을 넣고, 체험단 표시 책임을 대행사가 1차로 점검하게 정해 두는 편이 안전합니다.</p>
+          <aside class="cta-box cta-box--bottom" aria-label="무료 점검·견적 문의">
+  <div class="cta-box-text">
+    <p class="cta-box-kicker">FREE CHECK <span aria-hidden="true">/</span> 무료 3가지 점검</p>
+    <p class="cta-box-title">가게 이름이나 채널 링크만 보내 주시면, 빠진 정보와 바로 고칠 3가지를 정리해 드립니다.</p>
+    <p class="cta-box-sub">0원 · 카톡으로 전달하면 24시간 내 요약 · 영업 전화 없음</p>
+  </div>
+  <div class="cta-box-actions">
+    <a class="btn btn--solid" href="https://pf.kakao.com/_xdMIvX/chat" target="_blank" rel="noopener noreferrer">
+      카톡으로 3가지 무료 점검<span aria-hidden="true"> →</span><span class="sr-only"> (카카오톡 채널, 새 탭에서 열림)</span>
+    </a>
+  </div>
+</aside>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section section--tint related" aria-labelledby="related-title">
+    <div class="wrap">
+      <header class="section-head section-head--split">
+        <div class="section-head-main">
+          <p class="section-mark"><span class="section-label">KEEP READING</span></p>
+          <h2 class="section-title" id="related-title">이어서 읽기</h2>
+        </div>
+        <p class="section-note">같은 흐름에서 이어지는 글입니다. 지금 매장에 해당하는 지점부터 읽으시면 됩니다.</p>
+      </header>
+      <div class="cards cards--index cards--related">
+        <article class="card" data-category="전환·대행 기준">
+  <a class="card-media" href="../../insights/review-agency-guarantee-four-lines/" tabindex="-1" aria-hidden="true"><picture><source type="image/webp" srcset="../../assets/images/review-agency-contract-thumbnail-1086.webp" sizes="(max-width: 720px) 100vw, (max-width: 1200px) 50vw, 420px"><img src="../../assets/images/review-agency-contract-thumbnail.png" alt="카페 나무 테이블 위에 놓인 검은 노트와 펜, 옆에 놓인 커피" width="1086" height="1448" loading="lazy" decoding="async"></picture></a>
+  <div class="card-body">
+    <p class="card-meta"><span class="card-cat">전환·대행 기준</span><span class="card-sep" aria-hidden="true">/</span><time datetime="2026-12-04T08:30:00+09:00">2026.12.04</time><span class="card-sep" aria-hidden="true">/</span><span>읽기 7분</span></p>
+    <h3 class="card-title"><a href="../../insights/review-agency-guarantee-four-lines/">&#x27;실유저 방문 월 1,000건&#x27; 보장한다는 계약서 — 1년 만에 네 배로 늘어난 신고</a></h3>
+    <p class="card-text">사기성 온라인 광고대행 신고가 2025년 345건에서 2026년 1,357건으로 늘었습니다. &#x27;상위노출 25일 보장&#x27;, &#x27;실유저 방문 1,000건&#x27; 문구의 실체와 분쟁 609건의 결말, 계약 전에 계약서에 남길 네 줄을 정리했습니다.</p>
+    <span class="card-link" aria-hidden="true">READ <span>→</span></span>
+  </div>
+</article><article class="card" data-category="전환·대행 기준">
+  <a class="card-media" href="../../insights/geo-agency-price-three-questions/" tabindex="-1" aria-hidden="true"><picture><source type="image/webp" srcset="../../assets/images/geo-price-thumbnail-1600.webp" sizes="(max-width: 720px) 100vw, (max-width: 1200px) 50vw, 420px"><img src="../../assets/images/geo-price-thumbnail.png" alt="카페 테이블 위에 펼쳐 둔 견적서와 노트북, 그 옆에 식은 커피 한 잔" width="1672" height="941" loading="lazy" decoding="async"></picture></a>
+  <div class="card-body">
+    <p class="card-meta"><span class="card-cat">전환·대행 기준</span><span class="card-sep" aria-hidden="true">/</span><time datetime="2026-12-02T12:50:00+09:00">2026.12.02</time><span class="card-sep" aria-hidden="true">/</span><span>읽기 6분</span></p>
+    <h3 class="card-title"><a href="../../insights/geo-agency-price-three-questions/">AI 검색 최적화가 월 23만 원에서 300만 원까지 — 계약 전에 물을 세 줄</a></h3>
+    <p class="card-text">같은 AI 검색 최적화 대행이 월 23만 원부터 300만 원까지입니다. 비싼 곳도 노출은 보장하지 않습니다. 계약 전에 물을 세 줄과 요금표를 공개 자료로 비교했습니다.</p>
+    <span class="card-link" aria-hidden="true">READ <span>→</span></span>
+  </div>
+</article>
+      </div>
+    </div>
+  </section>
+</article>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-head">
+    <p class="footer-label">LET'S TALK</p>
+    <p class="footer-line">브랜드의 이야기를<br>고객이 선택할 이유로.</p>
+    <div class="footer-cta">
+      <a class="footer-talk" href="https://pf.kakao.com/_xdMIvX/chat" target="_blank" rel="noopener noreferrer">
+        <span>카카오톡으로 견적 문의</span><span class="footer-talk-arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="footer-talk" href="https://pf.kakao.com/_xdMIvX/chat" target="_blank" rel="noopener noreferrer">
+        <span>내 가게 3가지 무료 점검</span><span class="footer-talk-arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="wrap footer-grid">
+    <nav class="footer-col footer-col--nav" aria-label="홈 섹션 안내">
+      <h2 class="footer-col-title">INDEX</h2>
+      <ul class="footer-links footer-links--no">
+        <li><a href="../../"><span>01</span>홈</a></li>
+        <li><a href="../../portfolio/"><span>02</span>업종별 설계</a></li>
+        <li><a href="../../#free-check"><span>03</span>무료 점검</a></li>
+        <li><a href="../../#services"><span>04</span>서비스</a></li>
+        <li><a href="../../#pricing"><span>05</span>기준 가격</a></li>
+        <li><a href="../../#experience"><span>06</span>대표 경험</a></li>
+        <li><a href="../../#process"><span>07</span>연구 노트</a></li>
+        <li><a href="../../#contact"><span>08</span>상담</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer-col" aria-label="페이지 안내">
+      <h2 class="footer-col-title">PAGES</h2>
+      <ul class="footer-links">
+        <li><a href="../../marketing/">광고·마케팅</a></li>
+        <li><a href="../../consulting/">경영컨설팅</a></li>
+        <li><a href="../../studio/">콘텐츠·디자인</a></li>
+        <li><a href="../../insights/">인사이트</a></li>
+        <li><a href="../../about/">기업 소개</a></li>
+        <li><a href="../../contact/">상담 안내</a></li>
+        <li><a href="../../privacy/">개인정보처리방침</a></li>
+        <li><a href="../../rss.xml">RSS 구독</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-col">
+      <h2 class="footer-col-title">BUSINESS</h2>
+      <dl class="biz">
+        <div><dt>상호</dt><dd>NOTICE LAB (노티스랩)</dd></div>
+        <div><dt>대표</dt><dd>김지은</dd></div>
+        <div><dt>사업자등록번호</dt><dd>266-76-00532</dd></div>
+        <div><dt>주소</dt><dd>경기도 용인시 처인구 포곡읍</dd></div>
+        <div><dt>이메일</dt><dd><a href="mailto:noticelab@naver.com">noticelab@naver.com</a></dd></div>
+        <div><dt>전화</dt><dd><a href="tel:010-2000-0239">010-2000-0239</a></dd></div>
+        <div><dt>업종</dt><dd>광고대행업 · 경영컨설팅업 · 시각디자인업 · 전자상거래 소매업</dd></div>
+      </dl>
+    </div>
+
+    <div class="footer-col footer-col--note">
+      <h2 class="footer-col-title">NOTE</h2>
+      <p>업체가 제공한 기존 사진·영상을 바탕으로 제작하며, 별도 현장 촬영은 기본 서비스로 제공하지 않습니다.</p>
+      <p>상위 노출이나 매출을 보장하지 않습니다. 확인한 문제와 개선 방향만 안내합니다.</p>
+    </div>
+  </div>
+
+  <div class="wrap footer-word" aria-hidden="true">NOTICE LAB</div>
+
+  <div class="wrap footer-bottom">
+    <p>© 2026 NOTICE LAB (노티스랩). All rights reserved.</p>
+    <p>NAVER BLOG SINCE 2007 · YONGIN · SUWON · HWASEONG · SEONGNAM · GWANGJU</p>
+  </div>
+</footer>
+
+<script src="../../assets/js/site.js?v=10" defer></script>
+</body>
+</html>
