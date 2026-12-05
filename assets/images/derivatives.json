@@ -924,5 +924,29 @@
   "woori-loan-body.png": {
     "webp": "woori-loan-body-1086.webp",
     "og": null
+  },
+  "everland-dinner-thumbnail.png": {
+    "webp": "everland-dinner-thumbnail-946.webp",
+    "og": "og-everland-dinner-thumbnail.jpg"
+  },
+  "everland-dinner-body.png": {
+    "webp": "everland-dinner-body-1060.webp",
+    "og": null
+  },
+  "december-rain-thumbnail.png": {
+    "webp": "december-rain-thumbnail-1060.webp",
+    "og": "og-december-rain-thumbnail.jpg"
+  },
+  "december-rain-body.png": {
+    "webp": "december-rain-body-1060.webp",
+    "og": null
+  },
+  "ad-support-thumbnail.png": {
+    "webp": "ad-support-thumbnail-1060.webp",
+    "og": "og-ad-support-thumbnail.jpg"
+  },
+  "ad-support-body.png": {
+    "webp": "ad-support-body-1060.webp",
+    "og": null
   }
 }
