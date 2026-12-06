@@ -1092,5 +1092,29 @@
   "kakao-reserved-message-body.png": {
     "webp": "kakao-reserved-message-body-1086.webp",
     "og": null
+  },
+  "kakaomap-news-thumbnail.png": {
+    "webp": "kakaomap-news-thumbnail-1086.webp",
+    "og": "og-kakaomap-news-thumbnail.jpg"
+  },
+  "sbiz-ai-helper-thumbnail.png": {
+    "webp": "sbiz-ai-helper-thumbnail-1086.webp",
+    "og": "og-sbiz-ai-helper-thumbnail.jpg"
+  },
+  "meta-ai-label-thumbnail.png": {
+    "webp": "meta-ai-label-thumbnail-1086.webp",
+    "og": "og-meta-ai-label-thumbnail.jpg"
+  },
+  "kakaomap-news-body.png": {
+    "webp": "kakaomap-news-body-1142.webp",
+    "og": null
+  },
+  "sbiz-ai-helper-body.png": {
+    "webp": "sbiz-ai-helper-body-1086.webp",
+    "og": null
+  },
+  "meta-ai-label-body.png": {
+    "webp": "meta-ai-label-body-1086.webp",
+    "og": null
   }
 }
