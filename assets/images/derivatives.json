@@ -1068,5 +1068,29 @@
   "dark-pattern-body.png": {
     "webp": "dark-pattern-body-1086.webp",
     "og": null
+  },
+  "everland-closing-pogok-thumbnail.png": {
+    "webp": "everland-closing-pogok-thumbnail-1086.webp",
+    "og": "og-everland-closing-pogok-thumbnail.jpg"
+  },
+  "ad-subsidy-fourth-thumbnail.png": {
+    "webp": "ad-subsidy-fourth-thumbnail-1086.webp",
+    "og": "og-ad-subsidy-fourth-thumbnail.jpg"
+  },
+  "kakao-reserved-message-thumbnail.png": {
+    "webp": "kakao-reserved-message-thumbnail-1086.webp",
+    "og": "og-kakao-reserved-message-thumbnail.jpg"
+  },
+  "everland-closing-pogok-body.png": {
+    "webp": "everland-closing-pogok-body-1400.webp",
+    "og": null
+  },
+  "ad-subsidy-fourth-body.png": {
+    "webp": "ad-subsidy-fourth-body-1086.webp",
+    "og": null
+  },
+  "kakao-reserved-message-body.png": {
+    "webp": "kakao-reserved-message-body-1086.webp",
+    "og": null
   }
 }
