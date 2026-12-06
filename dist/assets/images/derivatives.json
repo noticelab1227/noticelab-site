@@ -948,5 +948,29 @@
   "ad-support-body.png": {
     "webp": "ad-support-body-1060.webp",
     "og": null
+  },
+  "railway-suji-thumbnail.png": {
+    "webp": "railway-suji-thumbnail-1086.webp",
+    "og": "og-railway-suji-thumbnail.jpg"
+  },
+  "railway-suji-body.png": {
+    "webp": "railway-suji-body-1122.webp",
+    "og": null
+  },
+  "smallbiz-budget-thumbnail.png": {
+    "webp": "smallbiz-budget-thumbnail-1122.webp",
+    "og": "og-smallbiz-budget-thumbnail.jpg"
+  },
+  "smallbiz-budget-body.png": {
+    "webp": "smallbiz-budget-body-1086.webp",
+    "og": null
+  },
+  "place-list-thumbnail.png": {
+    "webp": "place-list-thumbnail-1122.webp",
+    "og": "og-place-list-thumbnail.jpg"
+  },
+  "place-list-body.png": {
+    "webp": "place-list-body-1086.webp",
+    "og": null
   }
 }
