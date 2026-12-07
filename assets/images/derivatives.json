@@ -1116,5 +1116,29 @@
   "meta-ai-label-body.png": {
     "webp": "meta-ai-label-body-1086.webp",
     "og": null
+  },
+  "google-traffic-share-thumbnail.png": {
+    "webp": "google-traffic-share-thumbnail-1086.webp",
+    "og": "og-google-traffic-share-thumbnail.jpg"
+  },
+  "december-print-lead-time-thumbnail.png": {
+    "webp": "december-print-lead-time-thumbnail-1086.webp",
+    "og": "og-december-print-lead-time-thumbnail.jpg"
+  },
+  "instagram-original-content-thumbnail.png": {
+    "webp": "instagram-original-content-thumbnail-1086.webp",
+    "og": "og-instagram-original-content-thumbnail.jpg"
+  },
+  "google-traffic-share-body.png": {
+    "webp": "google-traffic-share-body-1086.webp",
+    "og": null
+  },
+  "december-print-lead-time-body.png": {
+    "webp": "december-print-lead-time-body-1086.webp",
+    "og": null
+  },
+  "instagram-original-content-body.png": {
+    "webp": "instagram-original-content-body-1086.webp",
+    "og": null
   }
 }
