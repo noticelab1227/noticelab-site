@@ -1140,5 +1140,29 @@
   "instagram-original-content-body.png": {
     "webp": "instagram-original-content-body-1086.webp",
     "og": null
+  },
+  "google-collected-info-thumbnail.png": {
+    "webp": "google-collected-info-thumbnail-1448.webp",
+    "og": "og-google-collected-info-thumbnail.jpg"
+  },
+  "coupang-eats-arrival-thumbnail.png": {
+    "webp": "coupang-eats-arrival-thumbnail-1086.webp",
+    "og": "og-coupang-eats-arrival-thumbnail.jpg"
+  },
+  "live-commerce-trust-thumbnail.png": {
+    "webp": "live-commerce-trust-thumbnail-1334.webp",
+    "og": "og-live-commerce-trust-thumbnail.jpg"
+  },
+  "google-collected-info-body.png": {
+    "webp": "google-collected-info-body-1086.webp",
+    "og": null
+  },
+  "coupang-eats-arrival-body.png": {
+    "webp": "coupang-eats-arrival-body-1086.webp",
+    "og": null
+  },
+  "live-commerce-trust-body.png": {
+    "webp": "live-commerce-trust-body-1086.webp",
+    "og": null
   }
 }
