@@ -972,5 +972,29 @@
   "place-list-body.png": {
     "webp": "place-list-body-1086.webp",
     "og": null
+  },
+  "pogok-receipt-thumbnail.png": {
+    "webp": "pogok-receipt-thumbnail-1086.webp",
+    "og": "og-pogok-receipt-thumbnail.jpg"
+  },
+  "pogok-receipt-body.png": {
+    "webp": "pogok-receipt-body-1122.webp",
+    "og": null
+  },
+  "fixed-cost-thumbnail.png": {
+    "webp": "fixed-cost-thumbnail-1086.webp",
+    "og": "og-fixed-cost-thumbnail.jpg"
+  },
+  "fixed-cost-body.png": {
+    "webp": "fixed-cost-body-1122.webp",
+    "og": null
+  },
+  "january-booking-thumbnail.png": {
+    "webp": "january-booking-thumbnail-1122.webp",
+    "og": "og-january-booking-thumbnail.jpg"
+  },
+  "january-booking-body.png": {
+    "webp": "january-booking-body-1086.webp",
+    "og": null
   }
 }
