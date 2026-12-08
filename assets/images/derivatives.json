@@ -996,5 +996,29 @@
   "january-booking-body.png": {
     "webp": "january-booking-body-1086.webp",
     "og": null
+  },
+  "rail-strike-station-cafe-thumbnail.png": {
+    "webp": "rail-strike-station-cafe-thumbnail-1600.webp",
+    "og": "og-rail-strike-station-cafe-thumbnail.jpg"
+  },
+  "rail-strike-commuters-body.png": {
+    "webp": "rail-strike-commuters-body-1400.webp",
+    "og": null
+  },
+  "place-ai-answer-thumbnail.png": {
+    "webp": "place-ai-answer-thumbnail-1600.webp",
+    "og": "og-place-ai-answer-thumbnail.jpg"
+  },
+  "place-ai-agent-body.png": {
+    "webp": "place-ai-agent-body-1400.webp",
+    "og": null
+  },
+  "year-end-hours-notice-thumbnail.png": {
+    "webp": "year-end-hours-notice-thumbnail-1600.webp",
+    "og": "og-year-end-hours-notice-thumbnail.jpg"
+  },
+  "year-end-hours-notice-body.png": {
+    "webp": "year-end-hours-notice-body-1400.webp",
+    "og": null
   }
 }
