@@ -1164,5 +1164,29 @@
   "live-commerce-trust-body.png": {
     "webp": "live-commerce-trust-body-1086.webp",
     "og": null
+  },
+  "rainy-week-search-thumbnail.png": {
+    "webp": "rainy-week-search-thumbnail-1600.webp",
+    "og": "og-rainy-week-search-thumbnail.jpg"
+  },
+  "policy-loan-2027-thumbnail.png": {
+    "webp": "policy-loan-2027-thumbnail-1600.webp",
+    "og": "og-policy-loan-2027-thumbnail.jpg"
+  },
+  "no-show-penalty-thumbnail.png": {
+    "webp": "no-show-penalty-thumbnail-1600.webp",
+    "og": "og-no-show-penalty-thumbnail.jpg"
+  },
+  "rainy-week-search-body.png": {
+    "webp": "rainy-week-search-body-1400.webp",
+    "og": null
+  },
+  "policy-loan-2027-body.png": {
+    "webp": "policy-loan-2027-body-1400.webp",
+    "og": null
+  },
+  "no-show-penalty-body.png": {
+    "webp": "no-show-penalty-body-1400.webp",
+    "og": null
   }
 }
