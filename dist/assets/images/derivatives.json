@@ -1188,5 +1188,29 @@
   "no-show-penalty-body.png": {
     "webp": "no-show-penalty-body-1400.webp",
     "og": null
+  },
+  "naver-ai-agent-question-thumbnail.png": {
+    "webp": "naver-ai-agent-question-thumbnail-1086.webp",
+    "og": "og-naver-ai-agent-question-thumbnail.jpg"
+  },
+  "voucher-cut-2027-thumbnail.png": {
+    "webp": "voucher-cut-2027-thumbnail-1086.webp",
+    "og": "og-voucher-cut-2027-thumbnail.jpg"
+  },
+  "meta-advantage-creative-thumbnail.png": {
+    "webp": "meta-advantage-creative-thumbnail-1086.webp",
+    "og": "og-meta-advantage-creative-thumbnail.jpg"
+  },
+  "naver-ai-agent-question-body.png": {
+    "webp": "naver-ai-agent-question-body-1086.webp",
+    "og": null
+  },
+  "voucher-cut-2027-body.png": {
+    "webp": "voucher-cut-2027-body-1086.webp",
+    "og": null
+  },
+  "meta-advantage-creative-body.png": {
+    "webp": "meta-advantage-creative-body-1400.webp",
+    "og": null
   }
 }
