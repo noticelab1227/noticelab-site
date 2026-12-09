@@ -1020,5 +1020,29 @@
   "year-end-hours-notice-body.png": {
     "webp": "year-end-hours-notice-body-1400.webp",
     "og": null
+  },
+  "suwon-festival-alley-thumbnail.png": {
+    "webp": "suwon-festival-alley-thumbnail-1600.webp",
+    "og": "og-suwon-festival-alley-thumbnail.jpg"
+  },
+  "festival-alley-walk-body.png": {
+    "webp": "festival-alley-walk-body-1400.webp",
+    "og": null
+  },
+  "startup-fund-2027-thumbnail.png": {
+    "webp": "startup-fund-2027-thumbnail-1600.webp",
+    "og": "og-startup-fund-2027-thumbnail.jpg"
+  },
+  "startup-plan-notebook-body.png": {
+    "webp": "startup-plan-notebook-body-1400.webp",
+    "og": null
+  },
+  "notice-retract-thumbnail.png": {
+    "webp": "notice-retract-thumbnail-1600.webp",
+    "og": "og-notice-retract-thumbnail.jpg"
+  },
+  "station-commuters-body.png": {
+    "webp": "station-commuters-body-1400.webp",
+    "og": null
   }
 }
