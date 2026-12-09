@@ -1244,5 +1244,29 @@
   "price-list-print-timing-body.png": {
     "webp": "price-list-print-timing-body-1400.webp",
     "og": null
+  },
+  "place-ai-summary-thumbnail.png": {
+    "webp": "place-ai-summary-thumbnail-1086.webp",
+    "og": "og-place-ai-summary-thumbnail.jpg"
+  },
+  "paper-price-january-thumbnail.png": {
+    "webp": "paper-price-january-thumbnail-1086.webp",
+    "og": "og-paper-price-january-thumbnail.jpg"
+  },
+  "delivery-total-cost-thumbnail.png": {
+    "webp": "delivery-total-cost-thumbnail-1086.webp",
+    "og": "og-delivery-total-cost-thumbnail.jpg"
+  },
+  "place-ai-summary-body.png": {
+    "webp": "place-ai-summary-body-1086.webp",
+    "og": null
+  },
+  "paper-price-january-body.png": {
+    "webp": "paper-price-january-body-1086.webp",
+    "og": null
+  },
+  "delivery-total-cost-body.png": {
+    "webp": "delivery-total-cost-body-1086.webp",
+    "og": null
   }
 }
