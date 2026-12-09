@@ -1212,5 +1212,37 @@
   "meta-advantage-creative-body.png": {
     "webp": "meta-advantage-creative-body-1400.webp",
     "og": null
+  },
+  "google-booking-switch-thumbnail.png": {
+    "webp": "google-booking-switch-thumbnail-1600.webp",
+    "og": "og-google-booking-switch-thumbnail.jpg"
+  },
+  "minimum-wage-price-list-thumbnail.png": {
+    "webp": "minimum-wage-price-list-thumbnail-1600.webp",
+    "og": "og-minimum-wage-price-list-thumbnail.jpg"
+  },
+  "voucher-dec18-thumbnail.png": {
+    "webp": "voucher-dec18-thumbnail-1600.webp",
+    "og": "og-voucher-dec18-thumbnail.jpg"
+  },
+  "google-booking-switch-body.png": {
+    "webp": "google-booking-switch-body-1400.webp",
+    "og": null
+  },
+  "minimum-wage-price-list-body.png": {
+    "webp": "minimum-wage-price-list-body-1400.webp",
+    "og": null
+  },
+  "voucher-dec18-body.png": {
+    "webp": "voucher-dec18-body-1400.webp",
+    "og": null
+  },
+  "price-list-print-timing-thumbnail.png": {
+    "webp": "price-list-print-timing-thumbnail-1600.webp",
+    "og": "og-price-list-print-timing-thumbnail.jpg"
+  },
+  "price-list-print-timing-body.png": {
+    "webp": "price-list-print-timing-body-1400.webp",
+    "og": null
   }
 }
