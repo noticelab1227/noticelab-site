@@ -1292,5 +1292,29 @@
   "threads-reply-body.png": {
     "webp": "threads-reply-body-1086.webp",
     "og": null
+  },
+  "kakao-bizboard-audit-thumbnail.png": {
+    "webp": "kakao-bizboard-audit-thumbnail-1086.webp",
+    "og": "og-kakao-bizboard-audit-thumbnail.jpg"
+  },
+  "platform-ad-placement-thumbnail.png": {
+    "webp": "platform-ad-placement-thumbnail-1086.webp",
+    "og": "og-platform-ad-placement-thumbnail.jpg"
+  },
+  "kakao-bizboard-audit-body.png": {
+    "webp": "kakao-bizboard-audit-body-1086.webp",
+    "og": null
+  },
+  "platform-ad-placement-body.png": {
+    "webp": "platform-ad-placement-body-1086.webp",
+    "og": null
+  },
+  "foreign-customer-spend-thumbnail.png": {
+    "webp": "foreign-customer-spend-thumbnail-1448.webp",
+    "og": "og-foreign-customer-spend-thumbnail.jpg"
+  },
+  "foreign-customer-spend-body2.png": {
+    "webp": "foreign-customer-spend-body2-1086.webp",
+    "og": null
   }
 }
