@@ -1044,5 +1044,29 @@
   "station-commuters-body.png": {
     "webp": "station-commuters-body-1400.webp",
     "og": null
+  },
+  "christmas-market-gyeonggi-thumbnail.png": {
+    "webp": "christmas-market-gyeonggi-thumbnail-1600.webp",
+    "og": "og-christmas-market-gyeonggi-thumbnail.jpg"
+  },
+  "art-market-family-body.png": {
+    "webp": "art-market-family-body-1400.webp",
+    "og": null
+  },
+  "delivery-payment-fee-thumbnail.png": {
+    "webp": "delivery-payment-fee-thumbnail-1600.webp",
+    "og": "og-delivery-payment-fee-thumbnail.jpg"
+  },
+  "receipt-counter-body.png": {
+    "webp": "receipt-counter-body-1400.webp",
+    "og": null
+  },
+  "saturday-clear-shopfront-thumbnail.png": {
+    "webp": "saturday-clear-shopfront-thumbnail-1600.webp",
+    "og": "og-saturday-clear-shopfront-thumbnail.jpg"
+  },
+  "cafe-window-empty-body.png": {
+    "webp": "cafe-window-empty-body-1400.webp",
+    "og": null
   }
 }
