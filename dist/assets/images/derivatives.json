@@ -1268,5 +1268,29 @@
   "delivery-total-cost-body.png": {
     "webp": "delivery-total-cost-body-1086.webp",
     "og": null
+  },
+  "place-ad-keyword-thumbnail.png": {
+    "webp": "place-ad-keyword-thumbnail-1448.webp",
+    "og": "og-place-ad-keyword-thumbnail.jpg"
+  },
+  "december-group-booking-thumbnail.png": {
+    "webp": "december-group-booking-thumbnail-1086.webp",
+    "og": "og-december-group-booking-thumbnail.jpg"
+  },
+  "threads-reply-thumbnail.png": {
+    "webp": "threads-reply-thumbnail-1122.webp",
+    "og": "og-threads-reply-thumbnail.jpg"
+  },
+  "place-ad-keyword-body.png": {
+    "webp": "place-ad-keyword-body-1086.webp",
+    "og": null
+  },
+  "december-group-booking-body.png": {
+    "webp": "december-group-booking-body-1400.webp",
+    "og": null
+  },
+  "threads-reply-body.png": {
+    "webp": "threads-reply-body-1086.webp",
+    "og": null
   }
 }
