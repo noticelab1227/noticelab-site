@@ -1316,5 +1316,29 @@
   "foreign-customer-spend-body2.png": {
     "webp": "foreign-customer-spend-body2-1086.webp",
     "og": null
+  },
+  "year-in-search-owner-thumbnail.png": {
+    "webp": "year-in-search-owner-thumbnail-1086.webp",
+    "og": "og-year-in-search-owner-thumbnail.jpg"
+  },
+  "live-commerce-owner-thumbnail.png": {
+    "webp": "live-commerce-owner-thumbnail-1086.webp",
+    "og": "og-live-commerce-owner-thumbnail.jpg"
+  },
+  "ads-assistant-report-thumbnail.png": {
+    "webp": "ads-assistant-report-thumbnail-1086.webp",
+    "og": "og-ads-assistant-report-thumbnail.jpg"
+  },
+  "year-in-search-street-body.png": {
+    "webp": "year-in-search-street-body-1086.webp",
+    "og": null
+  },
+  "live-commerce-setup-body.png": {
+    "webp": "live-commerce-setup-body-1086.webp",
+    "og": null
+  },
+  "ads-assistant-review-body.png": {
+    "webp": "ads-assistant-review-body-1086.webp",
+    "og": null
   }
 }
