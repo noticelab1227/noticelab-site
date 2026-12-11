@@ -1340,5 +1340,29 @@
   "ads-assistant-review-body.png": {
     "webp": "ads-assistant-review-body-1086.webp",
     "og": null
+  },
+  "car-repair-list-thumbnail.png": {
+    "webp": "car-repair-list-thumbnail-1086.webp",
+    "og": "og-car-repair-list-thumbnail.jpg"
+  },
+  "price-notice-wall-thumbnail.png": {
+    "webp": "price-notice-wall-thumbnail-1086.webp",
+    "og": "og-price-notice-wall-thumbnail.jpg"
+  },
+  "kakao-partner-meeting-thumbnail.png": {
+    "webp": "kakao-partner-meeting-thumbnail-1086.webp",
+    "og": "og-kakao-partner-meeting-thumbnail.jpg"
+  },
+  "car-repair-list-body.png": {
+    "webp": "car-repair-list-body-1086.webp",
+    "og": null
+  },
+  "price-notice-wall-body.png": {
+    "webp": "price-notice-wall-body-1086.webp",
+    "og": null
+  },
+  "kakao-partner-meeting-body.png": {
+    "webp": "kakao-partner-meeting-body-1086.webp",
+    "og": null
   }
 }
