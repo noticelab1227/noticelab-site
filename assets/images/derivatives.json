@@ -1068,5 +1068,29 @@
   "cafe-window-empty-body.png": {
     "webp": "cafe-window-empty-body-1400.webp",
     "og": null
+  },
+  "wonsam-fab-vans-thumbnail.png": {
+    "webp": "wonsam-fab-vans-thumbnail-1600.webp",
+    "og": "og-wonsam-fab-vans-thumbnail.jpg"
+  },
+  "wonsam-diner-table-body.png": {
+    "webp": "wonsam-diner-table-body-1400.webp",
+    "og": null
+  },
+  "warm-december-street-thumbnail.png": {
+    "webp": "warm-december-street-thumbnail-1600.webp",
+    "og": "og-warm-december-street-thumbnail.jpg"
+  },
+  "rainy-cafe-window-body.png": {
+    "webp": "rainy-cafe-window-body-1400.webp",
+    "og": null
+  },
+  "price-list-wall-thumbnail.png": {
+    "webp": "price-list-wall-thumbnail-1600.webp",
+    "og": "og-price-list-wall-thumbnail.jpg"
+  },
+  "counter-price-check-body.png": {
+    "webp": "counter-price-check-body-1400.webp",
+    "og": null
   }
 }
