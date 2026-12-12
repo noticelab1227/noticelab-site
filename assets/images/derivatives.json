@@ -1364,5 +1364,29 @@
   "kakao-partner-meeting-body.png": {
     "webp": "kakao-partner-meeting-body-1086.webp",
     "og": null
+  },
+  "onnuri-sign-thumbnail.png": {
+    "webp": "onnuri-sign-thumbnail-1086.webp",
+    "og": "og-onnuri-sign-thumbnail.jpg"
+  },
+  "onnuri-notice-body.png": {
+    "webp": "onnuri-notice-body-1086.webp",
+    "og": null
+  },
+  "tiktok-three-seconds-thumbnail.png": {
+    "webp": "tiktok-three-seconds-thumbnail-1086.webp",
+    "og": "og-tiktok-three-seconds-thumbnail.jpg"
+  },
+  "tiktok-cookie-hands.png": {
+    "webp": "tiktok-cookie-hands-1086.webp",
+    "og": null
+  },
+  "kakao-support-quote-thumbnail.png": {
+    "webp": "kakao-support-quote-thumbnail-1086.webp",
+    "og": "og-kakao-support-quote-thumbnail.jpg"
+  },
+  "kakao-1441-meeting.png": {
+    "webp": "kakao-1441-meeting-1086.webp",
+    "og": null
   }
 }
