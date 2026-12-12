@@ -1092,5 +1092,29 @@
   "counter-price-check-body.png": {
     "webp": "counter-price-check-body-1400.webp",
     "og": null
+  },
+  "moving-cart-thumbnail.png": {
+    "webp": "moving-cart-thumbnail-1600.webp",
+    "og": "og-moving-cart-thumbnail.jpg"
+  },
+  "new-home-first-meal-body.png": {
+    "webp": "new-home-first-meal-body-1400.webp",
+    "og": null
+  },
+  "counter-phone-reservation-thumbnail.png": {
+    "webp": "counter-phone-reservation-thumbnail-1600.webp",
+    "og": "og-counter-phone-reservation-thumbnail.jpg"
+  },
+  "hours-sign-door-body.png": {
+    "webp": "hours-sign-door-body-1400.webp",
+    "og": null
+  },
+  "fuel-price-sign-thumbnail.png": {
+    "webp": "fuel-price-sign-thumbnail-1600.webp",
+    "og": "og-fuel-price-sign-thumbnail.jpg"
+  },
+  "delivery-car-parking-body.png": {
+    "webp": "delivery-car-parking-body-1400.webp",
+    "og": null
   }
 }
