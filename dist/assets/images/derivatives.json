@@ -1388,5 +1388,29 @@
   "kakao-1441-meeting.png": {
     "webp": "kakao-1441-meeting-1086.webp",
     "og": null
+  },
+  "place-card-owner-phone.png": {
+    "webp": "place-card-owner-phone-1086.webp",
+    "og": "og-place-card-owner-phone.jpg"
+  },
+  "place-card-counter-hands.png": {
+    "webp": "place-card-counter-hands-1086.webp",
+    "og": null
+  },
+  "google-favicon-laptop.png": {
+    "webp": "google-favicon-laptop-1086.webp",
+    "og": "og-google-favicon-laptop.jpg"
+  },
+  "google-ordering-phone-desk.png": {
+    "webp": "google-ordering-phone-desk-1086.webp",
+    "og": null
+  },
+  "meta-ads-contract-table.png": {
+    "webp": "meta-ads-contract-table-1448.webp",
+    "og": "og-meta-ads-contract-table.jpg"
+  },
+  "meta-ads-manager-hand.png": {
+    "webp": "meta-ads-manager-hand-1086.webp",
+    "og": null
   }
 }
