@@ -1436,5 +1436,29 @@
   "receipts-calculator-desk-hand.png": {
     "webp": "receipts-calculator-desk-hand-1086.webp",
     "og": null
+  },
+  "new-year-notice-door-hand-phone.png": {
+    "webp": "new-year-notice-door-hand-phone-1086.webp",
+    "og": "og-new-year-notice-door-hand-phone.jpg"
+  },
+  "new-year-morning-alley-closed-shop.png": {
+    "webp": "new-year-morning-alley-closed-shop-1086.webp",
+    "og": null
+  },
+  "payroll-notebook-calculator-hand.png": {
+    "webp": "payroll-notebook-calculator-hand-1086.webp",
+    "og": null
+  },
+  "part-time-schedule-counter-talk.png": {
+    "webp": "part-time-schedule-counter-talk-1086.webp",
+    "og": "og-part-time-schedule-counter-talk.jpg"
+  },
+  "owner-phone-message-counter.png": {
+    "webp": "owner-phone-message-counter-1086.webp",
+    "og": "og-owner-phone-message-counter.jpg"
+  },
+  "reservation-desk-phone-waiting-customer.png": {
+    "webp": "reservation-desk-phone-waiting-customer-1086.webp",
+    "og": null
   }
 }

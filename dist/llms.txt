@@ -27,6 +27,9 @@
 - [개인정보처리방침](https://noticelab.pages.dev/privacy/)
 
 ## 인사이트
+- [1월 1일 검색은 사흘만 열립니다, 12월 30일까지 올려 두지 않으면 못 봅니다](https://noticelab.pages.dev/insights/new-year-search-window-three-days/): 새해 낱말 165개의 검색이 오르는 날 중앙값은 12월 30일이었습니다. 정점은 연말 사흘과 새해 첫 주에 몰립니다. 1월 1일에 올리면 늦고, 지역명이 붙은 롱테일을 12월 30일까지 올려야 합니다.
+- [내년 3일 연휴가 열 번입니다, 4월과 11월엔 빨간 날이 없습니다](https://noticelab.pages.dev/insights/2027-holiday-calendar-ten-long-weekends/): 2027년 공휴일은 24일, 그중 평일은 15일이고 3일 이상 연휴가 10번입니다. 4월과 11월에는 공휴일이 없습니다. 12월에 영업일과 인력, 예약 오픈 날짜를 정해 두면 1년이 편해집니다.
+- [예약 확정 문자에 '이번 주 20%' 한 줄, 그게 광고 메시지가 됩니다](https://noticelab.pages.dev/insights/alimtalk-audit-discount-line-advertising/): 카카오가 2026년 11월 1일 알림톡 심사 기준을 바꿨습니다. 예약 확정 안내에 할인 문구를 붙이면 정보성 메시지가 아니라 광고가 됩니다. 신청 1회는 발송 1회, 1월 전에 볼 세 칸입니다.
 - [24일 저녁에 문을 닫으면, 그날 제일 많이 오르는 검색을 놓칩니다](https://noticelab.pages.dev/insights/december-outing-search-split-161-percent/): 연말 검색은 1년 새 16.6% 줄었는데, 지방 크리스마스 마켓은 161.5%, 테마 공연은 165.1% 늘었습니다. 홈파티와 호캉스는 줄었습니다. 12월 마지막 두 주에 문을 열 자리를 정리했습니다.
 - [매출은 8% 빠졌는데 손님은 15% 줄었습니다, 대학가 치킨집에 무슨 일이](https://noticelab.pages.dev/insights/university-chicken-sales-count-drop-winter/): 9월 연세대 반경 700m 치킨집은 월매출 1,757만 원으로 8.15% 줄었는데, 매출 건수는 14.6% 줄었습니다. 건당 결제는 7.6% 올랐습니다. 방학에 팔 것은 한 사람 몫입니다.
 - [페이코 사고로 돈이 빠져나가지 않습니다, 노리는 건 정산계좌입니다](https://noticelab.pages.dev/insights/payco-merchant-data-leak-settlement-account/): 페이코 유출에 가맹점 36만 곳의 대표자·사업자·정산계좌 정보가 포함됐습니다. 결제 대금이 아니라 계좌가 바뀌는 사고입니다. 확인할 세 가지를 정리했습니다.
