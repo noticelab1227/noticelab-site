@@ -27,6 +27,9 @@
 - [개인정보처리방침](https://noticelab.pages.dev/privacy/)
 
 ## 인사이트
+- [홍보물은 만드는 일보다 붙이는 일이 어렵습니다 — 첫 문장과 마지막 한 줄](https://noticelab.pages.dev/insights/promo-placement-first-line/): 경북 점포 72곳이 AI로 홍보물을 직접 만들었습니다. 설문에 응한 42곳 중 19곳은 처음이었고 27곳이 변화를 체감했다고 답했습니다. 만드는 문턱이 낮아진 지금, 남은 일은 붙일 자리와 한 줄입니다.
+- [12월 31일부터 점주가 본사와 협의할 수 있습니다 — 가맹점이 준비할 숫자 네 개](https://noticelab.pages.dev/insights/franchise-law-owner-numbers-december/): 개정 가맹사업법이 12월 31일 시행됩니다. 공정위에 등록한 점주단체가 협의를 요청하면 본사가 응해야 하고, 거부하면 시정명령 대상입니다. 가맹점 37만 9,739개 가운데 개인 점주가 준비할 숫자 네 개를 정리했습니다.
+- [평일 낮 5등급 차량은 다닐 수 없습니다 — 가게 차부터 확인할 세 가지](https://noticelab.pages.dev/insights/gyeonggi-grade5-vehicle-shop-check/): 경기도는 12월 1일부터, 용인시는 12월 14일부터 계절관리제를 돌립니다. 평일 6~21시 배출가스 5등급 차량은 수도권에서 운행이 제한되고 하루 10만 원이 부과됩니다. 가게가 오늘 확인할 세 가지를 정리했습니다.
 - [기름값 30주째 내렸습니다 — 배달비를 내리기 전에 계산할 세 숫자](https://noticelab.pages.dev/insights/fuel-price-delivery-cost-three-numbers/): 12월 둘째 주 전국 휘발유는 1,852.2원, 경유는 1,840.1원으로 30주 연속 내렸습니다. 13차 석유 최고가격도 12월 12일부터 리터당 60원 내렸습니다. 배달비 조정 전에 볼 세 숫자.
 - [12월 15일 전 국민 무료 AI 3종이 열립니다 — 손님이 묻는 여섯 가지에 같은 답을 준비하세요](https://noticelab.pages.dev/insights/all-ai-three-windows-store-answers/): 12월 15일 SKT 에이닷올, 카카오 톡톡박사, KT 이음큐브가 무료로 나옵니다. 전화·카톡·TV 세 창구에서 손님이 같은 것을 묻습니다. 가게가 공개해 둔 영업시간·예약·주차·가격이 서로 어긋나면 생기는 일과, 15일 전에 맞출 세 가지를 정리했습니다.
 - [경기 전세가 서울보다 빨리 오릅니다 — 2월에 이사 올 손님을 12월에 잡는 세 문장](https://noticelab.pages.dev/insights/gyeonggi-jeonse-move-in-local-search/): 12월 첫째 주 경기 아파트 전셋값은 0.16% 올라 서울(0.13%)보다 빨랐습니다. 2027년 2월에는 갱신 만기가 3,883건 몰립니다. 이사 오는 손님은 단골이 없어 검색으로 가게를 고릅니다. 소개글에서 먼저 고칠 세 문장을 정리했습니다.

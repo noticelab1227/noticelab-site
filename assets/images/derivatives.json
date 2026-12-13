@@ -1116,5 +1116,29 @@
   "delivery-car-parking-body.png": {
     "webp": "delivery-car-parking-body-1400.webp",
     "og": null
+  },
+  "season-manage-grade5-thumbnail.png": {
+    "webp": "season-manage-grade5-thumbnail-1600.webp",
+    "og": "og-season-manage-grade5-thumbnail.jpg"
+  },
+  "season-manage-truck-body.png": {
+    "webp": "season-manage-truck-body-1400.webp",
+    "og": null
+  },
+  "franchise-negotiation-thumbnail.png": {
+    "webp": "franchise-negotiation-thumbnail-1600.webp",
+    "og": "og-franchise-negotiation-thumbnail.jpg"
+  },
+  "franchise-numbers-body.png": {
+    "webp": "franchise-numbers-body-1400.webp",
+    "og": null
+  },
+  "ai-promo-first-line-thumbnail.png": {
+    "webp": "ai-promo-first-line-thumbnail-1600.webp",
+    "og": "og-ai-promo-first-line-thumbnail.jpg"
+  },
+  "ai-promo-door-body.png": {
+    "webp": "ai-promo-door-body-1400.webp",
+    "og": null
   }
 }
