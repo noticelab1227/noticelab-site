@@ -1772,5 +1772,29 @@
   "policy-loan-2027-r-body.png": {
     "webp": "policy-loan-2027-r-body-1400.webp",
     "og": null
+  },
+  "google-booking-toggle-counter.png": {
+    "webp": "google-booking-toggle-counter-1086.webp",
+    "og": "og-google-booking-toggle-counter.jpg"
+  },
+  "google-map-door-phone-customer.png": {
+    "webp": "google-map-door-phone-customer-1086.webp",
+    "og": null
+  },
+  "delivery-app-market-bag-counter.png": {
+    "webp": "delivery-app-market-bag-counter-1086.webp",
+    "og": "og-delivery-app-market-bag-counter.jpg"
+  },
+  "takeout-paper-bag-table.png": {
+    "webp": "takeout-paper-bag-table-1086.webp",
+    "og": null
+  },
+  "voucher-extended-deadline-bills.png": {
+    "webp": "voucher-extended-deadline-bills-1086.webp",
+    "og": "og-voucher-extended-deadline-bills.jpg"
+  },
+  "voucher-calendar-february-mark.png": {
+    "webp": "voucher-calendar-february-mark-1086.webp",
+    "og": null
   }
 }
