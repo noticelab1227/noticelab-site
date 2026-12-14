@@ -1484,5 +1484,293 @@
   "contract-envelope-receipts-desk.png": {
     "webp": "contract-envelope-receipts-desk-1086.webp",
     "og": null
+  },
+  "december-deadline-thumbnail.png": {
+    "webp": "december-deadline-thumbnail-1536.webp",
+    "og": "og-december-deadline-thumbnail.jpg"
+  },
+  "december-deadline-body.png": {
+    "webp": "december-deadline-body-1400.webp",
+    "og": null
+  },
+  "cake-presale-thumbnail.png": {
+    "webp": "cake-presale-thumbnail-1536.webp",
+    "og": "og-cake-presale-thumbnail.jpg"
+  },
+  "cake-presale-body.png": {
+    "webp": "cake-presale-body-1400.webp",
+    "og": null
+  },
+  "foreign-tourists-thumbnail.png": {
+    "webp": "foreign-tourists-thumbnail-1536.webp",
+    "og": "og-foreign-tourists-thumbnail.jpg"
+  },
+  "foreign-tourists-body.png": {
+    "webp": "foreign-tourists-body-1400.webp",
+    "og": null
+  },
+  "budget-2027-thumbnail.png": {
+    "webp": "budget-2027-thumbnail-1536.webp",
+    "og": "og-budget-2027-thumbnail.jpg"
+  },
+  "budget-2027-body.png": {
+    "webp": "budget-2027-body-1400.webp",
+    "og": null
+  },
+  "rainy-takeout-thumbnail.png": {
+    "webp": "rainy-takeout-thumbnail-1536.webp",
+    "og": "og-rainy-takeout-thumbnail.jpg"
+  },
+  "rainy-takeout-body.png": {
+    "webp": "rainy-takeout-body-1400.webp",
+    "og": null
+  },
+  "golmok-arcade-thumbnail.png": {
+    "webp": "golmok-arcade-thumbnail-1122.webp",
+    "og": "og-golmok-arcade-thumbnail.jpg"
+  },
+  "golmok-arcade-body.png": {
+    "webp": "golmok-arcade-body-1086.webp",
+    "og": null
+  },
+  "prospect-online-gap-thumbnail.png": {
+    "webp": "prospect-online-gap-thumbnail-1122.webp",
+    "og": "og-prospect-online-gap-thumbnail.jpg"
+  },
+  "prospect-online-gap-body.png": {
+    "webp": "prospect-online-gap-body-1122.webp",
+    "og": null
+  },
+  "woori-loan-thumbnail.png": {
+    "webp": "woori-loan-thumbnail-1122.webp",
+    "og": "og-woori-loan-thumbnail.jpg"
+  },
+  "woori-loan-body.png": {
+    "webp": "woori-loan-body-1086.webp",
+    "og": null
+  },
+  "everland-dinner-thumbnail.png": {
+    "webp": "everland-dinner-thumbnail-946.webp",
+    "og": "og-everland-dinner-thumbnail.jpg"
+  },
+  "everland-dinner-body.png": {
+    "webp": "everland-dinner-body-1060.webp",
+    "og": null
+  },
+  "december-rain-thumbnail.png": {
+    "webp": "december-rain-thumbnail-1060.webp",
+    "og": "og-december-rain-thumbnail.jpg"
+  },
+  "december-rain-body.png": {
+    "webp": "december-rain-body-1060.webp",
+    "og": null
+  },
+  "ad-support-thumbnail.png": {
+    "webp": "ad-support-thumbnail-1060.webp",
+    "og": "og-ad-support-thumbnail.jpg"
+  },
+  "ad-support-body.png": {
+    "webp": "ad-support-body-1060.webp",
+    "og": null
+  },
+  "railway-suji-thumbnail.png": {
+    "webp": "railway-suji-thumbnail-1086.webp",
+    "og": "og-railway-suji-thumbnail.jpg"
+  },
+  "railway-suji-body.png": {
+    "webp": "railway-suji-body-1122.webp",
+    "og": null
+  },
+  "smallbiz-budget-thumbnail.png": {
+    "webp": "smallbiz-budget-thumbnail-1122.webp",
+    "og": "og-smallbiz-budget-thumbnail.jpg"
+  },
+  "smallbiz-budget-body.png": {
+    "webp": "smallbiz-budget-body-1086.webp",
+    "og": null
+  },
+  "place-list-thumbnail.png": {
+    "webp": "place-list-thumbnail-1122.webp",
+    "og": "og-place-list-thumbnail.jpg"
+  },
+  "place-list-body.png": {
+    "webp": "place-list-body-1086.webp",
+    "og": null
+  },
+  "pogok-receipt-thumbnail.png": {
+    "webp": "pogok-receipt-thumbnail-1086.webp",
+    "og": "og-pogok-receipt-thumbnail.jpg"
+  },
+  "pogok-receipt-body.png": {
+    "webp": "pogok-receipt-body-1122.webp",
+    "og": null
+  },
+  "fixed-cost-thumbnail.png": {
+    "webp": "fixed-cost-thumbnail-1086.webp",
+    "og": "og-fixed-cost-thumbnail.jpg"
+  },
+  "fixed-cost-body.png": {
+    "webp": "fixed-cost-body-1122.webp",
+    "og": null
+  },
+  "january-booking-thumbnail.png": {
+    "webp": "january-booking-thumbnail-1122.webp",
+    "og": "og-january-booking-thumbnail.jpg"
+  },
+  "january-booking-body.png": {
+    "webp": "january-booking-body-1086.webp",
+    "og": null
+  },
+  "rail-strike-station-cafe-thumbnail.png": {
+    "webp": "rail-strike-station-cafe-thumbnail-1600.webp",
+    "og": "og-rail-strike-station-cafe-thumbnail.jpg"
+  },
+  "rail-strike-commuters-body.png": {
+    "webp": "rail-strike-commuters-body-1400.webp",
+    "og": null
+  },
+  "place-ai-answer-thumbnail.png": {
+    "webp": "place-ai-answer-thumbnail-1600.webp",
+    "og": "og-place-ai-answer-thumbnail.jpg"
+  },
+  "place-ai-agent-body.png": {
+    "webp": "place-ai-agent-body-1400.webp",
+    "og": null
+  },
+  "year-end-hours-notice-thumbnail.png": {
+    "webp": "year-end-hours-notice-thumbnail-1600.webp",
+    "og": "og-year-end-hours-notice-thumbnail.jpg"
+  },
+  "year-end-hours-notice-body.png": {
+    "webp": "year-end-hours-notice-body-1400.webp",
+    "og": null
+  },
+  "suwon-festival-alley-thumbnail.png": {
+    "webp": "suwon-festival-alley-thumbnail-1600.webp",
+    "og": "og-suwon-festival-alley-thumbnail.jpg"
+  },
+  "festival-alley-walk-body.png": {
+    "webp": "festival-alley-walk-body-1400.webp",
+    "og": null
+  },
+  "startup-fund-2027-thumbnail.png": {
+    "webp": "startup-fund-2027-thumbnail-1600.webp",
+    "og": "og-startup-fund-2027-thumbnail.jpg"
+  },
+  "startup-plan-notebook-body.png": {
+    "webp": "startup-plan-notebook-body-1400.webp",
+    "og": null
+  },
+  "notice-retract-thumbnail.png": {
+    "webp": "notice-retract-thumbnail-1600.webp",
+    "og": "og-notice-retract-thumbnail.jpg"
+  },
+  "station-commuters-body.png": {
+    "webp": "station-commuters-body-1400.webp",
+    "og": null
+  },
+  "christmas-market-gyeonggi-thumbnail.png": {
+    "webp": "christmas-market-gyeonggi-thumbnail-1600.webp",
+    "og": "og-christmas-market-gyeonggi-thumbnail.jpg"
+  },
+  "art-market-family-body.png": {
+    "webp": "art-market-family-body-1400.webp",
+    "og": null
+  },
+  "delivery-payment-fee-thumbnail.png": {
+    "webp": "delivery-payment-fee-thumbnail-1600.webp",
+    "og": "og-delivery-payment-fee-thumbnail.jpg"
+  },
+  "receipt-counter-body.png": {
+    "webp": "receipt-counter-body-1400.webp",
+    "og": null
+  },
+  "saturday-clear-shopfront-thumbnail.png": {
+    "webp": "saturday-clear-shopfront-thumbnail-1600.webp",
+    "og": "og-saturday-clear-shopfront-thumbnail.jpg"
+  },
+  "cafe-window-empty-body.png": {
+    "webp": "cafe-window-empty-body-1400.webp",
+    "og": null
+  },
+  "wonsam-fab-vans-thumbnail.png": {
+    "webp": "wonsam-fab-vans-thumbnail-1600.webp",
+    "og": "og-wonsam-fab-vans-thumbnail.jpg"
+  },
+  "wonsam-diner-table-body.png": {
+    "webp": "wonsam-diner-table-body-1400.webp",
+    "og": null
+  },
+  "warm-december-street-thumbnail.png": {
+    "webp": "warm-december-street-thumbnail-1600.webp",
+    "og": "og-warm-december-street-thumbnail.jpg"
+  },
+  "rainy-cafe-window-body.png": {
+    "webp": "rainy-cafe-window-body-1400.webp",
+    "og": null
+  },
+  "price-list-wall-thumbnail.png": {
+    "webp": "price-list-wall-thumbnail-1600.webp",
+    "og": "og-price-list-wall-thumbnail.jpg"
+  },
+  "counter-price-check-body.png": {
+    "webp": "counter-price-check-body-1400.webp",
+    "og": null
+  },
+  "moving-cart-thumbnail.png": {
+    "webp": "moving-cart-thumbnail-1600.webp",
+    "og": "og-moving-cart-thumbnail.jpg"
+  },
+  "new-home-first-meal-body.png": {
+    "webp": "new-home-first-meal-body-1400.webp",
+    "og": null
+  },
+  "counter-phone-reservation-thumbnail.png": {
+    "webp": "counter-phone-reservation-thumbnail-1600.webp",
+    "og": "og-counter-phone-reservation-thumbnail.jpg"
+  },
+  "hours-sign-door-body.png": {
+    "webp": "hours-sign-door-body-1400.webp",
+    "og": null
+  },
+  "fuel-price-sign-thumbnail.png": {
+    "webp": "fuel-price-sign-thumbnail-1600.webp",
+    "og": "og-fuel-price-sign-thumbnail.jpg"
+  },
+  "delivery-car-parking-body.png": {
+    "webp": "delivery-car-parking-body-1400.webp",
+    "og": null
+  },
+  "season-manage-grade5-thumbnail.png": {
+    "webp": "season-manage-grade5-thumbnail-1600.webp",
+    "og": "og-season-manage-grade5-thumbnail.jpg"
+  },
+  "season-manage-truck-body.png": {
+    "webp": "season-manage-truck-body-1400.webp",
+    "og": null
+  },
+  "franchise-negotiation-thumbnail.png": {
+    "webp": "franchise-negotiation-thumbnail-1600.webp",
+    "og": "og-franchise-negotiation-thumbnail.jpg"
+  },
+  "franchise-numbers-body.png": {
+    "webp": "franchise-numbers-body-1400.webp",
+    "og": null
+  },
+  "ai-promo-first-line-thumbnail.png": {
+    "webp": "ai-promo-first-line-thumbnail-1600.webp",
+    "og": "og-ai-promo-first-line-thumbnail.jpg"
+  },
+  "ai-promo-door-body.png": {
+    "webp": "ai-promo-door-body-1400.webp",
+    "og": null
+  },
+  "policy-loan-2027-r-thumbnail.png": {
+    "webp": "policy-loan-2027-r-thumbnail-1536.webp",
+    "og": "og-policy-loan-2027-r-thumbnail.jpg"
+  },
+  "policy-loan-2027-r-body.png": {
+    "webp": "policy-loan-2027-r-body-1400.webp",
+    "og": null
   }
 }
