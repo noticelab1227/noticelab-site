@@ -1796,5 +1796,21 @@
   "voucher-calendar-february-mark.png": {
     "webp": "voucher-calendar-february-mark-1086.webp",
     "og": null
+  },
+  "genari-park-street-thumbnail.png": {
+    "webp": "genari-park-street-thumbnail-1600.webp",
+    "og": "og-genari-park-street-thumbnail.jpg"
+  },
+  "ai-phone-counter-thumbnail.png": {
+    "webp": "ai-phone-counter-thumbnail-1600.webp",
+    "og": "og-ai-phone-counter-thumbnail.jpg"
+  },
+  "genari-park-counter-body.png": {
+    "webp": "genari-park-counter-body-1400.webp",
+    "og": null
+  },
+  "ai-phone-wall-body.png": {
+    "webp": "ai-phone-wall-body-1400.webp",
+    "og": null
   }
 }
