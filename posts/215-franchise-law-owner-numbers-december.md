@@ -10,7 +10,7 @@ cover_alt: "프랜차이즈 매장 카운터에 놓인 계산기와 서류 뭉�
 og_image: /assets/images/og-franchise-negotiation-thumbnail.jpg
 og_image_alt: "12월 31일, 점주가 본사에 협의를 요청합니다"
 keywords: 가맹사업법, 점주단체, 가맹점주 협의, 시정명령, 필수품목, 판촉비 분담, 배달앱 수수료, 프랜차이즈 점주, 소상공인
-related: customer-data-three-places, delivery-payment-fee-settlement-check
+related: customer-data-three-places, delivery-prepay-fee-three-percent
 faq_heading: 자주 묻는 질문
 ---
 

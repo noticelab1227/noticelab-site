@@ -1,4 +1,4 @@
-검사한 HTML 232개
+검사한 HTML 227개
   - /404.html
   - /about/index.html
   - /consulting/index.html
@@ -8,7 +8,6 @@
   - /insights/2027-budget-small-business-confirmed/index.html
   - /insights/2027-holiday-calendar-ten-long-weekends/index.html
   - /insights/2027-minimum-wage-four-insurance-payroll/index.html
-  - /insights/2027-policy-fund-interest-support/index.html
   - /insights/2027-policy-loan-interest-subsidy-switch/index.html
   - /insights/2027-prospect-online-gap/index.html
   - /insights/2027-smallbiz-budget-loan-vs-grant/index.html
@@ -54,16 +53,13 @@
   - /insights/december-print-lead-time-coating-order/index.html
   - /insights/december-rain-record-store-checklist/index.html
   - /insights/delivery-fee-cap-15-percent-math/index.html
-  - /insights/delivery-payment-fee-settlement-check/index.html
   - /insights/delivery-platform-cost-262/index.html
   - /insights/delivery-prepay-fee-three-percent/index.html
   - /insights/delivery-total-cost-34-percent-forum/index.html
   - /insights/everland-closing-time-pogok-search/index.html
-  - /insights/everland-winter-evening-diners-pogok/index.html
   - /insights/exchange-rate-1321-ingredient-cost/index.html
   - /insights/exports-versus-food-businesses/index.html
   - /insights/five-employee-labor-law-2027/index.html
-  - /insights/fixed-cost-support-ends-2027/index.html
   - /insights/foreign-customer-neighborhood-spend-dec2/index.html
   - /insights/four-hour-break-request/index.html
   - /insights/franchise-law-owner-numbers-december/index.html
@@ -78,6 +74,7 @@
   - /insights/golmok-district-nameplate/index.html
   - /insights/google-ai-local-pack-buttons-test/index.html
   - /insights/google-booking-button-owner-switch/index.html
+  - /insights/google-booking-partner-switch/index.html
   - /insights/google-booking-switch-holiday-hours-dec7/index.html
   - /insights/google-collected-info-holiday-hours/index.html
   - /insights/google-maps-korea-walking-directions/index.html
@@ -136,7 +133,6 @@
   - /insights/npay-place-voucher-menu-unit/index.html
   - /insights/one-road-in-channel-risk/index.html
   - /insights/online-ad-subsidy-fourth-round-dec10/index.html
-  - /insights/online-ad-support-55man-160man/index.html
   - /insights/online-verified-product-md-meeting/index.html
   - /insights/onnuri-2027-refund-15-percent/index.html
   - /insights/onnuri-ten-percent-store-sign-december/index.html
@@ -145,14 +141,12 @@
   - /insights/payco-merchant-data-leak-settlement-account/index.html
   - /insights/place-ad-expected-keyword-remove-dec16/index.html
   - /insights/place-ad-slot-budget-design/index.html
-  - /insights/place-ai-asks-answer-three-fields/index.html
   - /insights/place-ai-summary-five-blanks/index.html
   - /insights/place-benefit-card-dec10/index.html
   - /insights/place-benefit-card-two-slots-dec10/index.html
   - /insights/place-booking-five-gates/index.html
   - /insights/place-gift-card-deposit/index.html
   - /insights/place-list-badge-not-ads/index.html
-  - /insights/place-list-benefit-cards-december/index.html
   - /insights/place-name-three-layers/index.html
   - /insights/place-plus-filter-neighborhood-search/index.html
   - /insights/place-review-count-november/index.html
@@ -162,7 +156,6 @@
   - /insights/policy-loan-rejection-ratio-2026/index.html
   - /insights/pos-ranking-toss-naver-report/index.html
   - /insights/powerlink-word-contains-exclude-dec3/index.html
-  - /insights/price-display-disposition-standard/index.html
   - /insights/price-list-print-timing-january/index.html
   - /insights/price-list-sign-suspension-relief/index.html
   - /insights/profit-gap-1020-december/index.html
@@ -181,6 +174,7 @@
   - /insights/review-agency-guarantee-four-lines/index.html
   - /insights/review-event-rules-2026/index.html
   - /insights/review-reply-three-lines/index.html
+  - /insights/sangsaeng-delivery-1240-billion/index.html
   - /insights/saturday-clear-day-weekend-notice/index.html
   - /insights/sbiz-ai-helper-december/index.html
   - /insights/season-search-calendar-timing/index.html
@@ -208,6 +202,7 @@
   - /insights/visiting-consultant-135-agency-quote/index.html
   - /insights/visiting-digital-education-november-30/index.html
   - /insights/voucher-25-deadline-december/index.html
+  - /insights/voucher-31-deadline-extension/index.html
   - /insights/voucher-cut-2027-print-budget/index.html
   - /insights/voucher-dec18-deadline-agency-claim-check/index.html
   - /insights/voucher-map-visibility/index.html
@@ -232,15 +227,55 @@
   - /privacy/index.html
   - /studio/index.html
 
-[경고] 9건
+[경고] 49건
   ! 참조되지 않는 자산: /assets/images/glass-light-study-760.webp
+  ! 참조되지 않는 자산: /assets/images/og-policy-loan-2027-r-thumbnail.jpg
+  ! 참조되지 않는 자산: /assets/images/og-delivery-payment-fee-thumbnail.jpg
+  ! 참조되지 않는 자산: /assets/images/delivery-payment-fee-thumbnail-1600.webp
   ! 참조되지 않는 자산: /assets/images/glass-light-study-520.webp
+  ! 참조되지 않는 자산: /assets/images/everland-dinner-body.png
+  ! 참조되지 않는 자산: /assets/images/ad-support-body.png
+  ! 참조되지 않는 자산: /assets/images/og-place-ai-answer-thumbnail.jpg
+  ! 참조되지 않는 자산: /assets/images/counter-price-check-body.png
+  ! 참조되지 않는 자산: /assets/images/fixed-cost-thumbnail.png
   ! 참조되지 않는 자산: /assets/images/glass-light-study.jpg
+  ! 참조되지 않는 자산: /assets/images/receipt-counter-body-1400.webp
+  ! 참조되지 않는 자산: /assets/images/place-list-thumbnail-1122.webp
   ! 참조되지 않는 자산: /assets/images/logo.png
+  ! 참조되지 않는 자산: /assets/images/place-list-body-1086.webp
+  ! 참조되지 않는 자산: /assets/images/ad-support-thumbnail-1060.webp
+  ! 참조되지 않는 자산: /assets/images/og-everland-dinner-thumbnail.jpg
+  ! 참조되지 않는 자산: /assets/images/ad-support-body-1060.webp
+  ! 참조되지 않는 자산: /assets/images/receipt-counter-body.png
+  ! 참조되지 않는 자산: /assets/images/delivery-payment-fee-thumbnail.png
+  ! 참조되지 않는 자산: /assets/images/policy-loan-2027-r-body-1400.webp
+  ! 참조되지 않는 자산: /assets/images/policy-loan-2027-r-body.png
   ! 참조되지 않는 자산: /assets/images/hero-atelier.jpg
+  ! 참조되지 않는 자산: /assets/images/counter-price-check-body-1400.webp
+  ! 참조되지 않는 자산: /assets/images/fixed-cost-body-1122.webp
+  ! 참조되지 않는 자산: /assets/images/og-ad-support-thumbnail.jpg
+  ! 참조되지 않는 자산: /assets/images/policy-loan-2027-r-thumbnail.png
+  ! 참조되지 않는 자산: /assets/images/place-ai-answer-thumbnail.png
   ! 참조되지 않는 자산: /assets/images/hero-atelier-1000.webp
+  ! 참조되지 않는 자산: /assets/images/place-ai-answer-thumbnail-1600.webp
+  ! 참조되지 않는 자산: /assets/images/place-list-thumbnail.png
+  ! 참조되지 않는 자산: /assets/images/price-list-wall-thumbnail-1600.webp
+  ! 참조되지 않는 자산: /assets/images/og-place-list-thumbnail.jpg
+  ! 참조되지 않는 자산: /assets/images/og-fixed-cost-thumbnail.jpg
+  ! 참조되지 않는 자산: /assets/images/fixed-cost-body.png
+  ! 참조되지 않는 자산: /assets/images/place-list-body.png
+  ! 참조되지 않는 자산: /assets/images/everland-dinner-thumbnail.png
+  ! 참조되지 않는 자산: /assets/images/og-price-list-wall-thumbnail.jpg
+  ! 참조되지 않는 자산: /assets/images/fixed-cost-thumbnail-1086.webp
   ! 참조되지 않는 자산: /assets/images/hero-atelier-720.webp
+  ! 참조되지 않는 자산: /assets/images/place-ai-agent-body-1400.webp
+  ! 참조되지 않는 자산: /assets/images/ad-support-thumbnail.png
   ! 참조되지 않는 자산: /assets/images/glass-light-study-1122.webp
+  ! 참조되지 않는 자산: /assets/images/price-list-wall-thumbnail.png
+  ! 참조되지 않는 자산: /assets/images/place-ai-agent-body.png
+  ! 참조되지 않는 자산: /assets/images/everland-dinner-body-1060.webp
+  ! 참조되지 않는 자산: /assets/images/policy-loan-2027-r-thumbnail-1536.webp
   ! 참조되지 않는 자산: /assets/images/hero-atelier-1402.webp
+  ! 참조되지 않는 자산: /assets/images/everland-dinner-thumbnail-946.webp
 
-[통과] 실패 0건, 경고 9건
+[통과] 실패 0건, 경고 49건

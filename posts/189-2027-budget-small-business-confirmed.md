@@ -10,7 +10,7 @@ cover_alt: "아침 햇살이 드는 책상 위의 서류와 계산기"
 og_image: /assets/images/og-budget-2027-thumbnail.jpg
 og_image_alt: "융자 4조 5,500억, 신청은 1월 준비는 12월"
 keywords: 2027 예산, 소상공인 정책자금, 소상공인 융자, 온누리상품권, 지역사랑상품권, 채무조정, 소상공인 지원금, 정책자금 신청
-related: 2027-policy-fund-interest-support, gyeonggi-december-deadline-five
+related: 2027-policy-loan-interest-subsidy-switch, gyeonggi-december-deadline-five
 faq_heading: 자주 묻는 질문
 ---
 

@@ -10,7 +10,7 @@ cover_alt: "겨울 야외 예술시장에서 작품을 살펴보는 가족"
 og_image: /assets/images/og-christmas-market-gyeonggi-thumbnail.jpg
 og_image_alt: "행사장에서 10분, 가게가 채울 세 칸"
 keywords: 용인 상상 아트마켓, 성남 스케이트장, 크리스마스 마켓, 용인 카페, 성남 음식점, 행사 마케팅, 플레이스 소개글, 지역 검색, 소상공인 마케팅
-related: suwon-festival-712-spillover-alley, everland-winter-evening-diners-pogok
+related: suwon-festival-712-spillover-alley, everland-closing-time-pogok-search
 faq_heading: 자주 묻는 질문
 ---
 

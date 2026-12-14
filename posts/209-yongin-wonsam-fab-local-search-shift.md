@@ -10,7 +10,7 @@ cover_alt: "이른 아침 산업단지 공사장 입구로 들어가는 작업 �
 og_image: /assets/images/og-wonsam-fab-vans-thumbnail.jpg
 og_image_alt: "하루 2만 명, 원삼 공사장 옆 가게의 세 가지"
 keywords: 용인 원삼 반도체, 용인 반도체 클러스터, 원삼 음식점, 처인구 카페, 이동읍 식당, 국가산단 상권, 플레이스 소개글, 지역 검색, 소상공인 마케팅
-related: cheoin-age-gap-local-keywords, everland-winter-evening-diners-pogok
+related: cheoin-age-gap-local-keywords, everland-closing-time-pogok-search
 faq_heading: 자주 묻는 질문
 ---
 

@@ -10,7 +10,7 @@ cover_alt: "해 질 무렵 주유소 가격 표시판 앞을 지나는 배달 �
 og_image: /assets/images/og-fuel-price-sign-thumbnail.jpg
 og_image_alt: "기름값 30주째 하락, 배달비 내려도 될까"
 keywords: 기름값, 휘발유 가격, 경유 가격, 석유 최고가격제, 유류비, 배달비, 자체 배달, 배달 원가, 최소주문금액, 소상공인 마케팅
-related: delivery-payment-fee-settlement-check, delivery-fee-cap-15-percent-math
+related: delivery-prepay-fee-three-percent, delivery-fee-cap-15-percent-math
 faq_heading: 자주 묻는 질문
 ---
 

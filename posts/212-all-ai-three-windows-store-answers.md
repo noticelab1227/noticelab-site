@@ -10,7 +10,7 @@ cover_alt: "카운터 위 전화기와 예약 수첩, 옆에 켜 둔 태블릿"
 og_image: /assets/images/og-counter-phone-reservation-thumbnail.jpg
 og_image_alt: "12월 15일, 손님의 AI가 예약을 맡깁니다"
 keywords: 모두의 AI, 에이닷올, 톡톡박사, 이음큐브, 전국민 AI, 전화 예약, 카카오톡 채널, 영업시간 안내, 가게 정보, 소상공인 마케팅
-related: place-ai-asks-answer-three-fields, neighborhood-density-ai-answer-keyword
+related: naver-ai-place-agent-question-dec10, neighborhood-density-ai-answer-keyword
 faq_heading: 자주 묻는 질문
 ---
 
