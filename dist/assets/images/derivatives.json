@@ -1460,5 +1460,29 @@
   "reservation-desk-phone-waiting-customer.png": {
     "webp": "reservation-desk-phone-waiting-customer-1086.webp",
     "og": null
+  },
+  "danggn-ad-card-owner-phone.png": {
+    "webp": "danggn-ad-card-owner-phone-1122.webp",
+    "og": "og-danggn-ad-card-owner-phone.jpg"
+  },
+  "danggn-neighborhood-alley-evening.png": {
+    "webp": "danggn-neighborhood-alley-evening-1086.webp",
+    "og": null
+  },
+  "payroll-minimum-wage-counter.png": {
+    "webp": "payroll-minimum-wage-counter-1448.webp",
+    "og": "og-payroll-minimum-wage-counter.jpg"
+  },
+  "parttime-shift-talk-kitchen.png": {
+    "webp": "parttime-shift-talk-kitchen-1400.webp",
+    "og": null
+  },
+  "ad-agency-refund-desk-statement.png": {
+    "webp": "ad-agency-refund-desk-statement-1086.webp",
+    "og": "og-ad-agency-refund-desk-statement.jpg"
+  },
+  "contract-envelope-receipts-desk.png": {
+    "webp": "contract-envelope-receipts-desk-1086.webp",
+    "og": null
   }
 }
