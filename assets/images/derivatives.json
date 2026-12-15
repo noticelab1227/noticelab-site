@@ -1836,5 +1836,29 @@
   "store-phone-reply-body.png": {
     "webp": "store-phone-reply-body-1400.webp",
     "og": null
+  },
+  "yongin-bus-seconds-thumbnail.png": {
+    "webp": "yongin-bus-seconds-thumbnail-1600.webp",
+    "og": "og-yongin-bus-seconds-thumbnail.jpg"
+  },
+  "year-end-dining-shift-thumbnail.png": {
+    "webp": "year-end-dining-shift-thumbnail-1600.webp",
+    "og": "og-year-end-dining-shift-thumbnail.jpg"
+  },
+  "digital-checkup-thumbnail.png": {
+    "webp": "digital-checkup-thumbnail-1600.webp",
+    "og": "og-digital-checkup-thumbnail.jpg"
+  },
+  "yongin-bus-seconds-body.png": {
+    "webp": "yongin-bus-seconds-body-1400.webp",
+    "og": null
+  },
+  "year-end-dining-shift-body.png": {
+    "webp": "year-end-dining-shift-body-1400.webp",
+    "og": null
+  },
+  "digital-checkup-body.png": {
+    "webp": "digital-checkup-body-1400.webp",
+    "og": null
   }
 }
