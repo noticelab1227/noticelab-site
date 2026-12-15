@@ -1812,5 +1812,29 @@
   "ai-phone-wall-body.png": {
     "webp": "ai-phone-wall-body-1400.webp",
     "og": null
+  },
+  "market-sign-street-thumbnail.png": {
+    "webp": "market-sign-street-thumbnail-1586.webp",
+    "og": "og-market-sign-street-thumbnail.jpg"
+  },
+  "bank-loan-paper-thumbnail.png": {
+    "webp": "bank-loan-paper-thumbnail-1586.webp",
+    "og": "og-bank-loan-paper-thumbnail.jpg"
+  },
+  "messenger-phone-counter-thumbnail.png": {
+    "webp": "messenger-phone-counter-thumbnail-1586.webp",
+    "og": "og-messenger-phone-counter-thumbnail.jpg"
+  },
+  "market-stall-tray-body.png": {
+    "webp": "market-stall-tray-body-1400.webp",
+    "og": null
+  },
+  "loan-passbook-desk-body.png": {
+    "webp": "loan-passbook-desk-body-1400.webp",
+    "og": null
+  },
+  "store-phone-reply-body.png": {
+    "webp": "store-phone-reply-body-1400.webp",
+    "og": null
   }
 }
