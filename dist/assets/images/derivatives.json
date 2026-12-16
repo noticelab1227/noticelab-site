@@ -1884,5 +1884,29 @@
   "owner-loan-calc-body.png": {
     "webp": "owner-loan-calc-body-1086.webp",
     "og": null
+  },
+  "yongin-golmok-support-thumbnail.png": {
+    "webp": "yongin-golmok-support-thumbnail-1600.webp",
+    "og": "og-yongin-golmok-support-thumbnail.jpg"
+  },
+  "traditional-market-delivery-thumbnail.png": {
+    "webp": "traditional-market-delivery-thumbnail-1600.webp",
+    "og": "og-traditional-market-delivery-thumbnail.jpg"
+  },
+  "naver-ad-sunset-thumbnail.png": {
+    "webp": "naver-ad-sunset-thumbnail-1600.webp",
+    "og": "og-naver-ad-sunset-thumbnail.jpg"
+  },
+  "yongin-golmok-support-body.png": {
+    "webp": "yongin-golmok-support-body-1400.webp",
+    "og": null
+  },
+  "traditional-market-delivery-body.png": {
+    "webp": "traditional-market-delivery-body-1400.webp",
+    "og": null
+  },
+  "naver-ad-sunset-body.png": {
+    "webp": "naver-ad-sunset-body-1400.webp",
+    "og": null
   }
 }

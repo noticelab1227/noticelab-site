@@ -23,6 +23,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IMG = os.path.join(ROOT, "assets", "images")
 FONT_BOLD = "/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.otf"
+FONT_BOLD_TTF = "/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.ttf"
 FONT_ALT = "/usr/share/fonts/opentype/ipafont-gothic/ipag.ttf"
 
 NAVY = (15, 23, 42)
@@ -53,7 +54,12 @@ DERIVATIVES = {
 
 
 def load_font(size: int) -> ImageFont.FreeTypeFont:
-    path = FONT_BOLD if os.path.exists(FONT_BOLD) else FONT_ALT
+    for candidate in (FONT_BOLD, FONT_BOLD_TTF, FONT_ALT):
+        if os.path.exists(candidate):
+            path = candidate
+            break
+    else:
+        path = FONT_ALT
     return ImageFont.truetype(path, size)
 
 
