@@ -1860,5 +1860,29 @@
   "digital-checkup-body.png": {
     "webp": "digital-checkup-body-1400.webp",
     "og": null
+  },
+  "bird-app-phone-thumbnail.png": {
+    "webp": "bird-app-phone-thumbnail-1086.webp",
+    "og": "og-bird-app-phone-thumbnail.jpg"
+  },
+  "ad-contract-desk-thumbnail.png": {
+    "webp": "ad-contract-desk-thumbnail-1086.webp",
+    "og": "og-ad-contract-desk-thumbnail.jpg"
+  },
+  "bird-app-counter-body.png": {
+    "webp": "bird-app-counter-body-1086.webp",
+    "og": null
+  },
+  "ad-contract-sign-body.png": {
+    "webp": "ad-contract-sign-body-1086.webp",
+    "og": null
+  },
+  "owner-loan-desk-thumbnail.png": {
+    "webp": "owner-loan-desk-thumbnail-1086.webp",
+    "og": "og-owner-loan-desk-thumbnail.jpg"
+  },
+  "owner-loan-calc-body.png": {
+    "webp": "owner-loan-calc-body-1086.webp",
+    "og": null
   }
 }
