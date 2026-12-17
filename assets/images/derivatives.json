@@ -1932,5 +1932,29 @@
   "naver-ad-placement-check-body.png": {
     "webp": "naver-ad-placement-check-body-1400.webp",
     "og": null
+  },
+  "alley-district-300-thumbnail.png": {
+    "webp": "alley-district-300-thumbnail-1344.webp",
+    "og": "og-alley-district-300-thumbnail.jpg"
+  },
+  "marriage-grant-100-thumbnail.png": {
+    "webp": "marriage-grant-100-thumbnail-1344.webp",
+    "og": "og-marriage-grant-100-thumbnail.jpg"
+  },
+  "bank-hack-channel-thumbnail.png": {
+    "webp": "bank-hack-channel-thumbnail-1344.webp",
+    "og": "og-bank-hack-channel-thumbnail.jpg"
+  },
+  "alley-district-300-body.png": {
+    "webp": "alley-district-300-body-1344.webp",
+    "og": null
+  },
+  "marriage-grant-100-body.png": {
+    "webp": "marriage-grant-100-body-1344.webp",
+    "og": null
+  },
+  "bank-hack-channel-body.png": {
+    "webp": "bank-hack-channel-body-1344.webp",
+    "og": null
   }
 }
