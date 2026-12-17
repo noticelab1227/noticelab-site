@@ -1908,5 +1908,29 @@
   "naver-ad-sunset-body.png": {
     "webp": "naver-ad-sunset-body-1400.webp",
     "og": null
+  },
+  "kakao-map-ai-manager-thumbnail.png": {
+    "webp": "kakao-map-ai-manager-thumbnail-1086.webp",
+    "og": "og-kakao-map-ai-manager-thumbnail.jpg"
+  },
+  "detailpage-content-support-thumbnail.png": {
+    "webp": "detailpage-content-support-thumbnail-1122.webp",
+    "og": "og-detailpage-content-support-thumbnail.jpg"
+  },
+  "naver-ad-placement-check-thumbnail.png": {
+    "webp": "naver-ad-placement-check-thumbnail-1086.webp",
+    "og": "og-naver-ad-placement-check-thumbnail.jpg"
+  },
+  "kakao-map-ai-manager-body.png": {
+    "webp": "kakao-map-ai-manager-body-1400.webp",
+    "og": null
+  },
+  "detailpage-content-support-body.png": {
+    "webp": "detailpage-content-support-body-1086.webp",
+    "og": null
+  },
+  "naver-ad-placement-check-body.png": {
+    "webp": "naver-ad-placement-check-body-1400.webp",
+    "og": null
   }
 }
