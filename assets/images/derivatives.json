@@ -1956,5 +1956,53 @@
   "bank-hack-channel-body.png": {
     "webp": "bank-hack-channel-body-1344.webp",
     "og": null
+  },
+  "district-search-keyword-thumbnail.png": {
+    "webp": "district-search-keyword-thumbnail-1344.webp",
+    "og": "og-district-search-keyword-thumbnail.jpg"
+  },
+  "voucher-minimum-wage-thumbnail.png": {
+    "webp": "voucher-minimum-wage-thumbnail-1344.webp",
+    "og": "og-voucher-minimum-wage-thumbnail.jpg"
+  },
+  "digital-level-test-thumbnail.png": {
+    "webp": "digital-level-test-thumbnail-1344.webp",
+    "og": "og-digital-level-test-thumbnail.jpg"
+  },
+  "district-search-keyword-body.png": {
+    "webp": "district-search-keyword-body-1344.webp",
+    "og": null
+  },
+  "voucher-minimum-wage-body.png": {
+    "webp": "voucher-minimum-wage-body-1344.webp",
+    "og": null
+  },
+  "digital-level-test-body.png": {
+    "webp": "digital-level-test-body-1344.webp",
+    "og": null
+  },
+  "map-discover-tab-thumbnail.png": {
+    "webp": "map-discover-tab-thumbnail-1344.webp",
+    "og": "og-map-discover-tab-thumbnail.jpg"
+  },
+  "december-dining-sales-thumbnail.png": {
+    "webp": "december-dining-sales-thumbnail-1344.webp",
+    "og": "og-december-dining-sales-thumbnail.jpg"
+  },
+  "place-membership-data-thumbnail.png": {
+    "webp": "place-membership-data-thumbnail-1344.webp",
+    "og": "og-place-membership-data-thumbnail.jpg"
+  },
+  "map-discover-tab-body.png": {
+    "webp": "map-discover-tab-body-1344.webp",
+    "og": null
+  },
+  "december-dining-sales-body.png": {
+    "webp": "december-dining-sales-body-1344.webp",
+    "og": null
+  },
+  "place-membership-check-body.png": {
+    "webp": "place-membership-check-body-1344.webp",
+    "og": null
   }
 }
