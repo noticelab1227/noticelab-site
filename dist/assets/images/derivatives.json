@@ -2004,5 +2004,29 @@
   "place-membership-check-body.png": {
     "webp": "place-membership-check-body-1344.webp",
     "og": null
+  },
+  "hwaseo-station-alley-thumbnail.png": {
+    "webp": "hwaseo-station-alley-thumbnail-1344.webp",
+    "og": "og-hwaseo-station-alley-thumbnail.jpg"
+  },
+  "naver-blog-report-thumbnail.png": {
+    "webp": "naver-blog-report-thumbnail-1344.webp",
+    "og": "og-naver-blog-report-thumbnail.jpg"
+  },
+  "ai-agent-payment-thumbnail.png": {
+    "webp": "ai-agent-payment-thumbnail-1344.webp",
+    "og": "og-ai-agent-payment-thumbnail.jpg"
+  },
+  "hwaseo-station-alley-body.png": {
+    "webp": "hwaseo-station-alley-body-1344.webp",
+    "og": null
+  },
+  "naver-blog-report-body.png": {
+    "webp": "naver-blog-report-body-1344.webp",
+    "og": null
+  },
+  "ai-agent-payment-body.png": {
+    "webp": "ai-agent-payment-body-1344.webp",
+    "og": null
   }
 }
