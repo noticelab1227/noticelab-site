@@ -2052,5 +2052,29 @@
   "aeo-agency-price-auto-ad-body.png": {
     "webp": "aeo-agency-price-auto-ad-body-864.webp",
     "og": null
+  },
+  "yongin-gwangju-expressway-thumbnail.png": {
+    "webp": "yongin-gwangju-expressway-thumbnail-1344.webp",
+    "og": "og-yongin-gwangju-expressway-thumbnail.jpg"
+  },
+  "kakao-self-gift-thumbnail.png": {
+    "webp": "kakao-self-gift-thumbnail-1344.webp",
+    "og": "og-kakao-self-gift-thumbnail.jpg"
+  },
+  "smallbiz-ai-training-thumbnail.png": {
+    "webp": "smallbiz-ai-training-thumbnail-1344.webp",
+    "og": "og-smallbiz-ai-training-thumbnail.jpg"
+  },
+  "yongin-gwangju-expressway-body.png": {
+    "webp": "yongin-gwangju-expressway-body-1344.webp",
+    "og": null
+  },
+  "kakao-self-gift-body.png": {
+    "webp": "kakao-self-gift-body-1344.webp",
+    "og": null
+  },
+  "smallbiz-ai-training-body.png": {
+    "webp": "smallbiz-ai-training-body-1344.webp",
+    "og": null
   }
 }
