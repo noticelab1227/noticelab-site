@@ -2028,5 +2028,29 @@
   "ai-agent-payment-body.png": {
     "webp": "ai-agent-payment-body-1344.webp",
     "og": null
+  },
+  "nabiyam-child-meal-app-thumbnail.png": {
+    "webp": "nabiyam-child-meal-app-thumbnail-1152.webp",
+    "og": "og-nabiyam-child-meal-app-thumbnail.jpg"
+  },
+  "delivery-review-policy-thumbnail.png": {
+    "webp": "delivery-review-policy-thumbnail-864.webp",
+    "og": "og-delivery-review-policy-thumbnail.jpg"
+  },
+  "aeo-agency-price-auto-ad-thumbnail.png": {
+    "webp": "aeo-agency-price-auto-ad-thumbnail-1344.webp",
+    "og": "og-aeo-agency-price-auto-ad-thumbnail.jpg"
+  },
+  "nabiyam-child-meal-app-body.png": {
+    "webp": "nabiyam-child-meal-app-body-864.webp",
+    "og": null
+  },
+  "delivery-review-policy-body.png": {
+    "webp": "delivery-review-policy-body-864.webp",
+    "og": null
+  },
+  "aeo-agency-price-auto-ad-body.png": {
+    "webp": "aeo-agency-price-auto-ad-body-864.webp",
+    "og": null
   }
 }
