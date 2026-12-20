@@ -2076,5 +2076,29 @@
   "smallbiz-ai-training-body.png": {
     "webp": "smallbiz-ai-training-body-1344.webp",
     "og": null
+  },
+  "naver-map-move-tab-thumbnail.png": {
+    "webp": "naver-map-move-tab-thumbnail-1344.webp",
+    "og": "og-naver-map-move-tab-thumbnail.jpg"
+  },
+  "empathy-consumption-store-video-thumbnail.png": {
+    "webp": "empathy-consumption-store-video-thumbnail-1344.webp",
+    "og": "og-empathy-consumption-store-video-thumbnail.jpg"
+  },
+  "naver-business-id-thumbnail.png": {
+    "webp": "naver-business-id-thumbnail-1344.webp",
+    "og": "og-naver-business-id-thumbnail.jpg"
+  },
+  "naver-map-move-tab-body.png": {
+    "webp": "naver-map-move-tab-body-1344.webp",
+    "og": null
+  },
+  "empathy-consumption-store-video-body.png": {
+    "webp": "empathy-consumption-store-video-body-1344.webp",
+    "og": null
+  },
+  "naver-business-id-body.png": {
+    "webp": "naver-business-id-body-1344.webp",
+    "og": null
   }
 }

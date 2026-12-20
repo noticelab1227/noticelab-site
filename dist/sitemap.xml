@@ -61,6 +61,24 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://noticelab.pages.dev/insights/naver-business-id-ad-account-history/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://noticelab.pages.dev/insights/empathy-consumption-store-video/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://noticelab.pages.dev/insights/naver-map-move-tab-destination-reservation/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://noticelab.pages.dev/insights/smallbiz-ai-training-blog-visit/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
