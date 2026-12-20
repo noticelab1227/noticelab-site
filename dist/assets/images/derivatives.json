@@ -2100,5 +2100,29 @@
   "naver-business-id-body.png": {
     "webp": "naver-business-id-body-1344.webp",
     "og": null
+  },
+  "seongnam-skate-next-week-thumbnail.png": {
+    "webp": "seongnam-skate-next-week-thumbnail-1344.webp",
+    "og": "og-seongnam-skate-next-week-thumbnail.jpg"
+  },
+  "2027-q1-electricity-thumbnail.png": {
+    "webp": "2027-q1-electricity-thumbnail-1344.webp",
+    "og": "og-2027-q1-electricity-thumbnail.jpg"
+  },
+  "january-2027-tax-calendar-thumbnail.png": {
+    "webp": "january-2027-tax-calendar-thumbnail-1344.webp",
+    "og": "og-january-2027-tax-calendar-thumbnail.jpg"
+  },
+  "seongnam-skate-next-week-body.png": {
+    "webp": "seongnam-skate-next-week-body-1344.webp",
+    "og": null
+  },
+  "2027-q1-electricity-body.png": {
+    "webp": "2027-q1-electricity-body-1344.webp",
+    "og": null
+  },
+  "january-2027-tax-calendar-body.png": {
+    "webp": "january-2027-tax-calendar-body-1344.webp",
+    "og": null
   }
 }
