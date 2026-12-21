@@ -2124,5 +2124,29 @@
   "january-2027-tax-calendar-body.png": {
     "webp": "january-2027-tax-calendar-body-1344.webp",
     "og": null
+  },
+  "place-recommended-news-thumbnail.png": {
+    "webp": "place-recommended-news-thumbnail-1344.webp",
+    "og": "og-place-recommended-news-thumbnail.jpg"
+  },
+  "neighborhood-cosmetics-thumbnail.png": {
+    "webp": "neighborhood-cosmetics-thumbnail-864.webp",
+    "og": "og-neighborhood-cosmetics-thumbnail.jpg"
+  },
+  "delivery-fee-half-orders-thumbnail.png": {
+    "webp": "delivery-fee-half-orders-thumbnail-1344.webp",
+    "og": "og-delivery-fee-half-orders-thumbnail.jpg"
+  },
+  "place-recommended-news-body.png": {
+    "webp": "place-recommended-news-body-864.webp",
+    "og": null
+  },
+  "neighborhood-cosmetics-body.png": {
+    "webp": "neighborhood-cosmetics-body-1344.webp",
+    "og": null
+  },
+  "delivery-fee-half-orders-body.png": {
+    "webp": "delivery-fee-half-orders-body-864.webp",
+    "og": null
   }
 }
