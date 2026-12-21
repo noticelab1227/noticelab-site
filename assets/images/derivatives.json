@@ -2148,5 +2148,29 @@
   "delivery-fee-half-orders-body.png": {
     "webp": "delivery-fee-half-orders-body-864.webp",
     "og": null
+  },
+  "hwaseong-smb-policy-2027-thumbnail.png": {
+    "webp": "hwaseong-smb-policy-2027-thumbnail-1344.webp",
+    "og": "og-hwaseong-smb-policy-2027-thumbnail.jpg"
+  },
+  "cold-wave-weekend-store-check-thumbnail.png": {
+    "webp": "cold-wave-weekend-store-check-thumbnail-1344.webp",
+    "og": "og-cold-wave-weekend-store-check-thumbnail.jpg"
+  },
+  "smallbiz-cost-structure-thumbnail.png": {
+    "webp": "smallbiz-cost-structure-thumbnail-1344.webp",
+    "og": "og-smallbiz-cost-structure-thumbnail.jpg"
+  },
+  "hwaseong-smb-policy-2027-body.png": {
+    "webp": "hwaseong-smb-policy-2027-body-1344.webp",
+    "og": null
+  },
+  "cold-wave-weekend-store-check-body.png": {
+    "webp": "cold-wave-weekend-store-check-body-1344.webp",
+    "og": null
+  },
+  "smallbiz-cost-structure-body.png": {
+    "webp": "smallbiz-cost-structure-body-1344.webp",
+    "og": null
   }
 }
