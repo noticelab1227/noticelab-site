@@ -2172,5 +2172,29 @@
   "smallbiz-cost-structure-body.png": {
     "webp": "smallbiz-cost-structure-body-1344.webp",
     "og": null
+  },
+  "store-homepage-visits-thumbnail.png": {
+    "webp": "store-homepage-visits-thumbnail-1344.webp",
+    "og": "og-store-homepage-visits-thumbnail.jpg"
+  },
+  "smb-finance-2027-thumbnail.png": {
+    "webp": "smb-finance-2027-thumbnail-864.webp",
+    "og": "og-smb-finance-2027-thumbnail.jpg"
+  },
+  "meta-ad-library-long-running-thumbnail.png": {
+    "webp": "meta-ad-library-long-running-thumbnail-1152.webp",
+    "og": "og-meta-ad-library-long-running-thumbnail.jpg"
+  },
+  "store-homepage-visits-body.png": {
+    "webp": "store-homepage-visits-body-1344.webp",
+    "og": null
+  },
+  "smb-finance-2027-body.png": {
+    "webp": "smb-finance-2027-body-1344.webp",
+    "og": null
+  },
+  "meta-ad-library-long-running-body.png": {
+    "webp": "meta-ad-library-long-running-body-1344.webp",
+    "og": null
   }
 }
