@@ -2196,5 +2196,29 @@
   "meta-ad-library-long-running-body.png": {
     "webp": "meta-ad-library-long-running-body-1344.webp",
     "og": null
+  },
+  "suwon-hwaseong-tree-winter-thumbnail.png": {
+    "webp": "suwon-hwaseong-tree-winter-thumbnail-1344.webp",
+    "og": "og-suwon-hwaseong-tree-winter-thumbnail.jpg"
+  },
+  "seocheon-earthquake-store-check-thumbnail.png": {
+    "webp": "seocheon-earthquake-store-check-thumbnail-1344.webp",
+    "og": "og-seocheon-earthquake-store-check-thumbnail.jpg"
+  },
+  "owner-hourly-wage-marketing-thumbnail.png": {
+    "webp": "owner-hourly-wage-marketing-thumbnail-1344.webp",
+    "og": "og-owner-hourly-wage-marketing-thumbnail.jpg"
+  },
+  "suwon-hwaseong-tree-winter-body.png": {
+    "webp": "suwon-hwaseong-tree-winter-body-1344.webp",
+    "og": null
+  },
+  "seocheon-earthquake-store-check-body.png": {
+    "webp": "seocheon-earthquake-store-check-body-1344.webp",
+    "og": null
+  },
+  "owner-hourly-wage-marketing-body.png": {
+    "webp": "owner-hourly-wage-marketing-body-1344.webp",
+    "og": null
   }
 }
