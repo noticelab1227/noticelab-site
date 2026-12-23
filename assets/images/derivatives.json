@@ -2220,5 +2220,29 @@
   "owner-hourly-wage-marketing-body.png": {
     "webp": "owner-hourly-wage-marketing-body-1344.webp",
     "og": null
+  },
+  "yongin-health-certificate-free-thumbnail.png": {
+    "webp": "yongin-health-certificate-free-thumbnail-1344.webp",
+    "og": "og-yongin-health-certificate-free-thumbnail.jpg"
+  },
+  "self-employed-interest-1698-thumbnail.png": {
+    "webp": "self-employed-interest-1698-thumbnail-1344.webp",
+    "og": "og-self-employed-interest-1698-thumbnail.jpg"
+  },
+  "strong-smallbiz-milestone-estimate-thumbnail.png": {
+    "webp": "strong-smallbiz-milestone-estimate-thumbnail-1344.webp",
+    "og": "og-strong-smallbiz-milestone-estimate-thumbnail.jpg"
+  },
+  "yongin-health-certificate-free-body.png": {
+    "webp": "yongin-health-certificate-free-body-1344.webp",
+    "og": null
+  },
+  "self-employed-interest-1698-body.png": {
+    "webp": "self-employed-interest-1698-body-1344.webp",
+    "og": null
+  },
+  "strong-smallbiz-milestone-estimate-body.png": {
+    "webp": "strong-smallbiz-milestone-estimate-body-1344.webp",
+    "og": null
   }
 }
