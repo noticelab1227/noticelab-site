@@ -2292,5 +2292,29 @@
   "ad-video-subcontract-ftc-body.png": {
     "webp": "ad-video-subcontract-ftc-body-1344.webp",
     "og": null
+  },
+  "yongin-special-city-19-permits-thumbnail.png": {
+    "webp": "yongin-special-city-19-permits-thumbnail-1344.webp",
+    "og": "og-yongin-special-city-19-permits-thumbnail.jpg"
+  },
+  "self-gifting-1to4man-gift-thumbnail.png": {
+    "webp": "self-gifting-1to4man-gift-thumbnail-1344.webp",
+    "og": "og-self-gifting-1to4man-gift-thumbnail.jpg"
+  },
+  "sangsaeng-delivery-app-1240-thumbnail.png": {
+    "webp": "sangsaeng-delivery-app-1240-thumbnail-1344.webp",
+    "og": "og-sangsaeng-delivery-app-1240-thumbnail.jpg"
+  },
+  "yongin-special-city-19-permits-body.png": {
+    "webp": "yongin-special-city-19-permits-body-1344.webp",
+    "og": null
+  },
+  "self-gifting-1to4man-gift-body.png": {
+    "webp": "self-gifting-1to4man-gift-body-1344.webp",
+    "og": null
+  },
+  "sangsaeng-delivery-app-1240-body.png": {
+    "webp": "sangsaeng-delivery-app-1240-body-1344.webp",
+    "og": null
   }
 }
