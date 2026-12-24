@@ -2301,10 +2301,6 @@
     "webp": "self-gifting-1to4man-gift-thumbnail-1344.webp",
     "og": "og-self-gifting-1to4man-gift-thumbnail.jpg"
   },
-  "sangsaeng-delivery-app-1240-thumbnail.png": {
-    "webp": "sangsaeng-delivery-app-1240-thumbnail-1344.webp",
-    "og": "og-sangsaeng-delivery-app-1240-thumbnail.jpg"
-  },
   "yongin-special-city-19-permits-body.png": {
     "webp": "yongin-special-city-19-permits-body-1344.webp",
     "og": null
@@ -2313,8 +2309,12 @@
     "webp": "self-gifting-1to4man-gift-body-1344.webp",
     "og": null
   },
-  "sangsaeng-delivery-app-1240-body.png": {
-    "webp": "sangsaeng-delivery-app-1240-body-1344.webp",
+  "year-end-first-round-only-delivery-thumbnail.png": {
+    "webp": "year-end-first-round-only-delivery-thumbnail-1344.webp",
+    "og": "og-year-end-first-round-only-delivery-thumbnail.jpg"
+  },
+  "year-end-first-round-only-delivery-body.png": {
+    "webp": "year-end-first-round-only-delivery-body-1344.webp",
     "og": null
   }
 }

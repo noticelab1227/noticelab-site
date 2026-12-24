@@ -17,10 +17,10 @@ from prepare_images import IMG, make_og, make_webp  # noqa: E402
 DERIVATIVES = {
     "yongin-special-city-19-permits-thumbnail.png": (1600, ("용인특례시가 경기도 사무 19개를", "직접 맡습니다 · 2027년 6월 3일")),
     "self-gifting-1to4man-gift-thumbnail.png": (1600, ("남에게는 1~4만 원", "나에게는 여행과 건강")),
-    "sangsaeng-delivery-app-1240-thumbnail.png": (1600, ("상생배달앱 1,240억", "12곳 중 3곳 안팎, 2월부터 쿠폰")),
+    "year-end-first-round-only-delivery-thumbnail.png": (1600, ("송년회는 1차만 짧게", "음식·음료 카드 7주 연속 감소")),
     "yongin-special-city-19-permits-body.png": (1400, None),
     "self-gifting-1to4man-gift-body.png": (1400, None),
-    "sangsaeng-delivery-app-1240-body.png": (1400, None),
+    "year-end-first-round-only-delivery-body.png": (1400, None),
 }
 
 
