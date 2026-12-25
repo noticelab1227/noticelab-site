@@ -2316,5 +2316,29 @@
   "year-end-first-round-only-delivery-body.png": {
     "webp": "year-end-first-round-only-delivery-body-1344.webp",
     "og": null
+  },
+  "new-year-sunrise-time-thumbnail.png": {
+    "webp": "new-year-sunrise-time-thumbnail-1344.webp",
+    "og": "og-new-year-sunrise-time-thumbnail.jpg"
+  },
+  "franchise-289-workers-thumbnail.png": {
+    "webp": "franchise-289-workers-thumbnail-1344.webp",
+    "og": "og-franchise-289-workers-thumbnail.jpg"
+  },
+  "ai-ghost-author-agency-thumbnail.png": {
+    "webp": "ai-ghost-author-agency-thumbnail-1344.webp",
+    "og": "og-ai-ghost-author-agency-thumbnail.jpg"
+  },
+  "new-year-sunrise-time-body.png": {
+    "webp": "new-year-sunrise-time-body-1344.webp",
+    "og": null
+  },
+  "franchise-289-workers-body.png": {
+    "webp": "franchise-289-workers-body-1344.webp",
+    "og": null
+  },
+  "ai-ghost-author-agency-body.png": {
+    "webp": "ai-ghost-author-agency-body-1344.webp",
+    "og": null
   }
 }
