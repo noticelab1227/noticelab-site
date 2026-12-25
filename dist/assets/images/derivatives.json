@@ -2340,5 +2340,29 @@
   "ai-ghost-author-agency-body.png": {
     "webp": "ai-ghost-author-agency-body-1344.webp",
     "og": null
+  },
+  "gyeonggi-2027-budget-local-currency-thumbnail.png": {
+    "webp": "gyeonggi-2027-budget-local-currency-thumbnail-1344.webp",
+    "og": "og-gyeonggi-2027-budget-local-currency-thumbnail.jpg"
+  },
+  "baemin-hangreut-one-person-delivery-thumbnail.png": {
+    "webp": "baemin-hangreut-one-person-delivery-thumbnail-1344.webp",
+    "og": "og-baemin-hangreut-one-person-delivery-thumbnail.jpg"
+  },
+  "customs-hack-860000-customer-data-thumbnail.png": {
+    "webp": "customs-hack-860000-customer-data-thumbnail-1344.webp",
+    "og": "og-customs-hack-860000-customer-data-thumbnail.jpg"
+  },
+  "gyeonggi-2027-budget-local-currency-body.png": {
+    "webp": "gyeonggi-2027-budget-local-currency-body-1344.webp",
+    "og": null
+  },
+  "baemin-hangreut-one-person-delivery-body.png": {
+    "webp": "baemin-hangreut-one-person-delivery-body-1344.webp",
+    "og": null
+  },
+  "customs-hack-860000-customer-data-body.png": {
+    "webp": "customs-hack-860000-customer-data-body-1344.webp",
+    "og": null
   }
 }
