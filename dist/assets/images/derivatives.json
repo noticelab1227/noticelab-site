@@ -2412,5 +2412,29 @@
   "freelancer-withholding-22-percent-body.png": {
     "webp": "freelancer-withholding-22-percent-body-1344.webp",
     "og": null
+  },
+  "kimryangjang-escalator-slow-access-thumbnail.png": {
+    "webp": "kimryangjang-escalator-slow-access-thumbnail-1344.webp",
+    "og": "og-kimryangjang-escalator-slow-access-thumbnail.jpg"
+  },
+  "naver-ai-briefing-five-week-blog-thumbnail.png": {
+    "webp": "naver-ai-briefing-five-week-blog-thumbnail-1344.webp",
+    "og": "og-naver-ai-briefing-five-week-blog-thumbnail.jpg"
+  },
+  "chatgpt-search-three-factors-agency-thumbnail.png": {
+    "webp": "chatgpt-search-three-factors-agency-thumbnail-1344.webp",
+    "og": "og-chatgpt-search-three-factors-agency-thumbnail.jpg"
+  },
+  "kimryangjang-escalator-slow-access-body.png": {
+    "webp": "kimryangjang-escalator-slow-access-body-1344.webp",
+    "og": null
+  },
+  "naver-ai-briefing-five-week-blog-body.png": {
+    "webp": "naver-ai-briefing-five-week-blog-body-1344.webp",
+    "og": null
+  },
+  "chatgpt-search-three-factors-agency-body.png": {
+    "webp": "chatgpt-search-three-factors-agency-body-1344.webp",
+    "og": null
   }
 }
