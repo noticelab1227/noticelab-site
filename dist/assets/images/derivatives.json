@@ -2484,5 +2484,29 @@
   "allinone-marketing-290k-body.png": {
     "webp": "allinone-marketing-290k-body-1344.webp",
     "og": null
+  },
+  "suwon-pay-300k-thumbnail.png": {
+    "webp": "suwon-pay-300k-thumbnail-1344.webp",
+    "og": "og-suwon-pay-300k-thumbnail.jpg"
+  },
+  "seongnam-quasi-budget-thumbnail.png": {
+    "webp": "seongnam-quasi-budget-thumbnail-1344.webp",
+    "og": "og-seongnam-quasi-budget-thumbnail.jpg"
+  },
+  "smallbiz-notice-2027-thumbnail.png": {
+    "webp": "smallbiz-notice-2027-thumbnail-1344.webp",
+    "og": "og-smallbiz-notice-2027-thumbnail.jpg"
+  },
+  "suwon-pay-300k-body.png": {
+    "webp": "suwon-pay-300k-body-1344.webp",
+    "og": null
+  },
+  "seongnam-quasi-budget-body.png": {
+    "webp": "seongnam-quasi-budget-body-1344.webp",
+    "og": null
+  },
+  "smallbiz-notice-2027-body.png": {
+    "webp": "smallbiz-notice-2027-body-1344.webp",
+    "og": null
   }
 }
