@@ -2460,5 +2460,29 @@
   "meta-muse-interests-body.png": {
     "webp": "meta-muse-interests-body-1344.webp",
     "og": null
+  },
+  "suwon-hwaseong-newyear-traffic-thumbnail.png": {
+    "webp": "suwon-hwaseong-newyear-traffic-thumbnail-1344.webp",
+    "og": "og-suwon-hwaseong-newyear-traffic-thumbnail.jpg"
+  },
+  "newyear-first-week-content-thumbnail.png": {
+    "webp": "newyear-first-week-content-thumbnail-1344.webp",
+    "og": "og-newyear-first-week-content-thumbnail.jpg"
+  },
+  "allinone-marketing-290k-thumbnail.png": {
+    "webp": "allinone-marketing-290k-thumbnail-1344.webp",
+    "og": "og-allinone-marketing-290k-thumbnail.jpg"
+  },
+  "suwon-hwaseong-newyear-traffic-body.png": {
+    "webp": "suwon-hwaseong-newyear-traffic-body-1344.webp",
+    "og": null
+  },
+  "newyear-first-week-content-body.png": {
+    "webp": "newyear-first-week-content-body-1344.webp",
+    "og": null
+  },
+  "allinone-marketing-290k-body.png": {
+    "webp": "allinone-marketing-290k-body-1344.webp",
+    "og": null
   }
 }
