@@ -2508,5 +2508,29 @@
   "smallbiz-notice-2027-body.png": {
     "webp": "smallbiz-notice-2027-body-1344.webp",
     "og": null
+  },
+  "yongin-golmok-38-39-thumbnail.png": {
+    "webp": "yongin-golmok-38-39-thumbnail-1344.webp",
+    "og": "og-yongin-golmok-38-39-thumbnail.jpg"
+  },
+  "danggn-chat-order-thumbnail.png": {
+    "webp": "danggn-chat-order-thumbnail-1344.webp",
+    "og": "og-danggn-chat-order-thumbnail.jpg"
+  },
+  "threads-partner-180-thumbnail.png": {
+    "webp": "threads-partner-180-thumbnail-1344.webp",
+    "og": "og-threads-partner-180-thumbnail.jpg"
+  },
+  "yongin-golmok-38-39-body.png": {
+    "webp": "yongin-golmok-38-39-body-1344.webp",
+    "og": null
+  },
+  "danggn-chat-order-body.png": {
+    "webp": "danggn-chat-order-body-1344.webp",
+    "og": null
+  },
+  "threads-partner-180-body.png": {
+    "webp": "threads-partner-180-body-1344.webp",
+    "og": null
   }
 }
