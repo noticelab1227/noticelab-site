@@ -2532,5 +2532,29 @@
   "threads-partner-180-body.png": {
     "webp": "threads-partner-180-body-1344.webp",
     "og": null
+  },
+  "poeun-media-facade-thumbnail.png": {
+    "webp": "poeun-media-facade-thumbnail-1344.webp",
+    "og": "og-poeun-media-facade-thumbnail.jpg"
+  },
+  "seoul-dining-night-sales-thumbnail.png": {
+    "webp": "seoul-dining-night-sales-thumbnail-1344.webp",
+    "og": "og-seoul-dining-night-sales-thumbnail.jpg"
+  },
+  "franchisee-group-negotiation-thumbnail.png": {
+    "webp": "franchisee-group-negotiation-thumbnail-1344.webp",
+    "og": "og-franchisee-group-negotiation-thumbnail.jpg"
+  },
+  "poeun-media-facade-body.png": {
+    "webp": "poeun-media-facade-body-1344.webp",
+    "og": null
+  },
+  "seoul-dining-night-sales-body.png": {
+    "webp": "seoul-dining-night-sales-body-1344.webp",
+    "og": null
+  },
+  "franchisee-group-negotiation-body.png": {
+    "webp": "franchisee-group-negotiation-body-1344.webp",
+    "og": null
   }
 }
