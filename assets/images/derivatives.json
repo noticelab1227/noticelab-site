@@ -2580,5 +2580,29 @@
   "agency-fee-break-even-body.png": {
     "webp": "agency-fee-break-even-body-1344.webp",
     "og": null
+  },
+  "gungpyeong-sunset-thumbnail.png": {
+    "webp": "gungpyeong-sunset-thumbnail-1344.webp",
+    "og": "og-gungpyeong-sunset-thumbnail.jpg"
+  },
+  "retail-sales-january-photos-thumbnail.png": {
+    "webp": "retail-sales-january-photos-thumbnail-1344.webp",
+    "og": "og-retail-sales-january-photos-thumbnail.jpg"
+  },
+  "wage-insurance-support-2027-thumbnail.png": {
+    "webp": "wage-insurance-support-2027-thumbnail-1344.webp",
+    "og": "og-wage-insurance-support-2027-thumbnail.jpg"
+  },
+  "gungpyeong-sunset-body.png": {
+    "webp": "gungpyeong-sunset-body-1344.webp",
+    "og": null
+  },
+  "retail-sales-january-photos-body.png": {
+    "webp": "retail-sales-january-photos-body-1344.webp",
+    "og": null
+  },
+  "wage-insurance-support-2027-body.png": {
+    "webp": "wage-insurance-support-2027-body-1344.webp",
+    "og": null
   }
 }
