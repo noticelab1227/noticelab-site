@@ -2556,5 +2556,29 @@
   "franchisee-group-negotiation-body.png": {
     "webp": "franchisee-group-negotiation-body-1344.webp",
     "og": null
+  },
+  "yongin-jungang-market-complex-thumbnail.png": {
+    "webp": "yongin-jungang-market-complex-thumbnail-1344.webp",
+    "og": "og-yongin-jungang-market-complex-thumbnail.jpg"
+  },
+  "consumption-coupon-2027-thumbnail.png": {
+    "webp": "consumption-coupon-2027-thumbnail-1344.webp",
+    "og": "og-consumption-coupon-2027-thumbnail.jpg"
+  },
+  "agency-fee-break-even-thumbnail.png": {
+    "webp": "agency-fee-break-even-thumbnail-1344.webp",
+    "og": "og-agency-fee-break-even-thumbnail.jpg"
+  },
+  "yongin-jungang-market-complex-body.png": {
+    "webp": "yongin-jungang-market-complex-body-1344.webp",
+    "og": null
+  },
+  "consumption-coupon-2027-body.png": {
+    "webp": "consumption-coupon-2027-body-1344.webp",
+    "og": null
+  },
+  "agency-fee-break-even-body.png": {
+    "webp": "agency-fee-break-even-body-1344.webp",
+    "og": null
   }
 }
