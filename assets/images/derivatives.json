@@ -2628,5 +2628,29 @@
   "storefront-vacancy-conversion-body.png": {
     "webp": "storefront-vacancy-conversion-body-1344.webp",
     "og": null
+  },
+  "newyear-coldwave-store-thumbnail.png": {
+    "webp": "newyear-coldwave-store-thumbnail-1344.webp",
+    "og": "og-newyear-coldwave-store-thumbnail.jpg"
+  },
+  "gasoline-cap-lifted-store-thumbnail.png": {
+    "webp": "gasoline-cap-lifted-store-thumbnail-1344.webp",
+    "og": "og-gasoline-cap-lifted-store-thumbnail.jpg"
+  },
+  "growth-consumption-alley-policy-thumbnail.png": {
+    "webp": "growth-consumption-alley-policy-thumbnail-1344.webp",
+    "og": "og-growth-consumption-alley-policy-thumbnail.jpg"
+  },
+  "newyear-coldwave-store-body.png": {
+    "webp": "newyear-coldwave-store-body-1344.webp",
+    "og": null
+  },
+  "gasoline-cap-lifted-store-body.png": {
+    "webp": "gasoline-cap-lifted-store-body-1344.webp",
+    "og": null
+  },
+  "growth-consumption-alley-policy-body.png": {
+    "webp": "growth-consumption-alley-policy-body-1344.webp",
+    "og": null
   }
 }
