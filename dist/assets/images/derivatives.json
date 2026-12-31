@@ -2604,5 +2604,29 @@
   "wage-insurance-support-2027-body.png": {
     "webp": "wage-insurance-support-2027-body-1344.webp",
     "og": null
+  },
+  "yongin-m4166-bus-thumbnail.png": {
+    "webp": "yongin-m4166-bus-thumbnail-1344.webp",
+    "og": "og-yongin-m4166-bus-thumbnail.jpg"
+  },
+  "traditional-market-bundled-delivery-thumbnail.png": {
+    "webp": "traditional-market-bundled-delivery-thumbnail-1344.webp",
+    "og": "og-traditional-market-bundled-delivery-thumbnail.jpg"
+  },
+  "storefront-vacancy-conversion-thumbnail.png": {
+    "webp": "storefront-vacancy-conversion-thumbnail-1344.webp",
+    "og": "og-storefront-vacancy-conversion-thumbnail.jpg"
+  },
+  "yongin-m4166-bus-body.png": {
+    "webp": "yongin-m4166-bus-body-1344.webp",
+    "og": null
+  },
+  "traditional-market-bundled-delivery-body.png": {
+    "webp": "traditional-market-bundled-delivery-body-1344.webp",
+    "og": null
+  },
+  "storefront-vacancy-conversion-body.png": {
+    "webp": "storefront-vacancy-conversion-body-1344.webp",
+    "og": null
   }
 }
