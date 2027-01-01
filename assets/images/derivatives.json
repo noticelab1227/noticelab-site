@@ -2652,5 +2652,29 @@
   "growth-consumption-alley-policy-body.png": {
     "webp": "growth-consumption-alley-policy-body-1344.webp",
     "og": null
+  },
+  "yongin-semiconductor-cluster-water-thumbnail.png": {
+    "webp": "yongin-semiconductor-cluster-water-thumbnail-1152.webp",
+    "og": "og-yongin-semiconductor-cluster-water-thumbnail.jpg"
+  },
+  "december-cpi-29-store-costs-thumbnail.png": {
+    "webp": "december-cpi-29-store-costs-thumbnail-864.webp",
+    "og": "og-december-cpi-29-store-costs-thumbnail.jpg"
+  },
+  "newstart-fund-2027-agency-order-thumbnail.png": {
+    "webp": "newstart-fund-2027-agency-order-thumbnail-864.webp",
+    "og": "og-newstart-fund-2027-agency-order-thumbnail.jpg"
+  },
+  "yongin-semiconductor-cluster-water-body.png": {
+    "webp": "yongin-semiconductor-cluster-water-body-1344.webp",
+    "og": null
+  },
+  "december-cpi-29-store-costs-body.png": {
+    "webp": "december-cpi-29-store-costs-body-864.webp",
+    "og": null
+  },
+  "newstart-fund-2027-agency-order-body.png": {
+    "webp": "newstart-fund-2027-agency-order-body-1344.webp",
+    "og": null
   }
 }
